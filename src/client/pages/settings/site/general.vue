@@ -3,18 +3,18 @@ import {
     onMounted,
     ref
 } from 'vue'
-import { toast } from 'vue-sonner'
-
-import { useForm, fetcher } from '@sidekick-coder/zenith-kit/client'
-import { FormImageUploader, } from '@sidekick-coder/zenith-kit/components'
-import FormTextField from '#client/components/FormTextField.vue'
-import Button from '#client/components/Button.vue'
-import Card from '#client/components/ui/card/Card.vue'
-import CardFooter from '#client/components/ui/card/CardFooter.vue'
-import CardContent from '#client/components/ui/card/CardContent.vue'
+import { fetcher, toast, useForm } from '@sidekick-coder/zenith-kit/client'
+import {
+    Card,
+    CardContent,
+    CardFooter,
+    FormImageUploader,
+    FormTextField,
+    PageSubtitle,
+    PageTitle,
+    ZButton as Button,
+} from '@sidekick-coder/zenith-kit/components'
 import siteSchema from '#shared/schemas/siteSchema.ts'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
 
 const loading = ref(false)
 const saving = ref(false)

@@ -3,4 +3,3 @@ name: admin
 description: zenith admin dashboard
 dependencies:
   - repository: "@sidekick-coder/zenith-plugin-design"
-

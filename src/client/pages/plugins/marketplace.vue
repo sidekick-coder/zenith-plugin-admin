@@ -1,11 +1,8 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue'
 import { Card, CardContent, CardHeader, CardTitle, CardFooter, ZButton } from '@sidekick-coder/zenith-kit/components'
-import Icon from '#client/components/Icon.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
-import PageTitle from '#client/components/PageTitle.vue'
-import Badge from '#client/components/ui/badge/Badge.vue'
-import { $fetch } from '#client/utils/fetcher.ts'
+import { ZIcon as Icon, PageTitle, PageSubtitle, Badge } from '@sidekick-coder/zenith-kit/components'
+import { fetcher } from '@sidekick-coder/zenith-kit/client'
 
 interface MarketplaceItem {
     repository: string
@@ -37,7 +34,7 @@ function pluginPath(item: MarketplaceItem) {
 async function load() {
     loading.value = true
 
-    const [error, response] = await $fetch.try<MarketplaceResponse>('/api/plugins/marketplace')
+    const [error, response] = await fetcher.try<MarketplaceResponse>('/api/plugins/marketplace')
 
     loading.value = false
 

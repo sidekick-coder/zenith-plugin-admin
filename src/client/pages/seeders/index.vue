@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
-import { toast } from 'vue-sonner'
-import { Play, RefreshCw } from 'lucide-vue-next'
-import { $fetch } from '#client/utils/fetcher.ts'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
-import DataTable, { defineColumns } from '#client/components/DataTable.vue'
-import AlertButton from '#client/components/AlertButton.vue'
-import Button from '#client/components/Button.vue'
-import { Input } from '#client/components/ui/input'
+import { defineColumns, fetcher, toast } from '@sidekick-coder/zenith-kit/client'
+import {
+    Input,
+    ZIcon,
+    PageTitle,
+    PageSubtitle,
+    ZDataTable as DataTable,
+    ZAlertButton as AlertButton,
+    ZButton as Button,
+} from '@sidekick-coder/zenith-kit/components'
 
 interface Seeder {
     name: string
@@ -47,7 +48,7 @@ async function load() {
     loading.value = true
 
     const query = source.value ? `?source=${encodeURIComponent(source.value)}` : ''
-    const [, data] = await $fetch.try(`/api/seeders${query}`)
+    const [, data] = await fetcher.try(`/api/seeders${query}`)
 
     seeders.value = Array.isArray(data) ? (data as Seeder[]) : []
 
@@ -62,7 +63,7 @@ async function runAll() {
     const body: any = {}
     if (source.value) body.source = source.value
 
-    const [error] = await $fetch.try('/api/seeders/run', {
+    const [error] = await fetcher.try('/api/seeders/run', {
         method: 'POST',
         body 
     })
@@ -77,7 +78,7 @@ async function runAll() {
 async function runOne(seeder: Seeder) {
     runningSeed.value = seeder.name
 
-    const [error] = await $fetch.try('/api/seeders/run', {
+    const [error] = await fetcher.try('/api/seeders/run', {
         method: 'POST',
         body: {
             source: seeder.source,
@@ -118,7 +119,8 @@ async function runOne(seeder: Seeder) {
                 :disabled="runningAll || !!runningSeed"
                 @click="load"
             >
-                <RefreshCw
+                <ZIcon
+                    name="RefreshCw"
                     class="size-4"
                     :class="{ 'animate-spin': loading }"
                 />
@@ -154,7 +156,10 @@ async function runOne(seeder: Seeder) {
                     :description="$t('This will run this seeder')"
                     @confirm="runOne(row)"
                 >
-                    <Play class="size-4" />
+                    <ZIcon
+                        name="Play"
+                        class="size-4"
+                    />
                 </AlertButton>
             </div>
         </template>

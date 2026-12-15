@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import Button from '#client/components/Button.vue'
-import Icon from '#client/components/Icon.vue'
+import { ZButton as Button, ZIcon as Icon } from '@sidekick-coder/zenith-kit/components'
 
 const route = useRoute()
 

@@ -2,14 +2,18 @@
 import { useForm, toast, fetcher, waitForServer } from '@sidekick-coder/zenith-kit/client'
 import { ref } from 'vue'
 
-import { FormTextField, FormFilePicker, ZButton } from '@sidekick-coder/zenith-kit/components'
+import {
+    Card,
+    CardContent,
+    CardFooter,
+    FormFilePicker,
+    FormTextField,
+    PageSubtitle,
+    PageTitle,
+    ZButton,
+} from '@sidekick-coder/zenith-kit/components'
 
 import { validator } from '@sidekick-coder/zenith-kit/shared'
-import Card from '#client/components/ui/card/Card.vue'
-import CardFooter from '#client/components/ui/card/CardFooter.vue'
-import CardContent from '#client/components/ui/card/CardContent.vue'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
 
 const loading = ref(false)
 const saving = ref(false)

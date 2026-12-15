@@ -2,14 +2,18 @@
 import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { waitForServer } from '@sidekick-coder/zenith-kit/client'
-import { ZButton } from '@sidekick-coder/zenith-kit/components'
-import { toast } from 'vue-sonner'
-import Icon from '#client/components/Icon.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
-import PageTitle from '#client/components/PageTitle.vue'
-import { Card, CardContent, CardHeader, CardTitle } from '#client/components/ui/card'
-import { Skeleton } from '#client/components/ui/skeleton'
-import { $fetch } from '#client/utils/fetcher.ts'
+import {
+    Card,
+    CardContent,
+    CardHeader,
+    CardTitle,
+    PageSubtitle,
+    PageTitle,
+    Skeleton,
+    ZButton,
+    ZIcon as Icon,
+} from '@sidekick-coder/zenith-kit/components'
+import { fetcher, toast } from '@sidekick-coder/zenith-kit/client'
 
 interface MarketplaceItem {
     repository: string
@@ -31,7 +35,7 @@ const loading = ref(true)
 const installing = ref(false)
 
 async function load() {
-    const [error, response] = await $fetch.try<MarketplaceItem>(
+    const [error, response] = await fetcher.try<MarketplaceItem>(
         `/api/plugins/marketplace/${pluginId.value}`,
     )
 
@@ -51,7 +55,7 @@ async function install() {
 
     installing.value = true
 
-    const [error] = await $fetch.try('/api/plugins/install', {
+    const [error] = await fetcher.try('/api/plugins/install', {
         method: 'POST',
         data: {
             repository: item.value.repository,

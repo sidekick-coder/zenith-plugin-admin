@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
-import { toast } from 'vue-sonner'
-import { EllipsisVertical } from 'lucide-vue-next'
 import { ZBtn, ZAlert, ZIcon } from '@sidekick-coder/zenith-kit/components'
-import { fetcher } from '@sidekick-coder/zenith-kit/client'
+import { defineColumns, fetcher, toast } from '@sidekick-coder/zenith-kit/client'
 import {
     Input,
     PageTitle,
@@ -13,12 +11,10 @@ import {
     DropdownMenuTrigger,
     DropdownMenuGroup,
     DropdownMenuItem,
+    ZDataTable as DataTable,
+    Badge,
+    ZBtn as Button
 } from '@sidekick-coder/zenith-kit/components'
-import { orderBy } from 'lodash-es'
-import { $fetch } from '#client/utils/fetcher.ts'
-import DataTable, { defineColumns } from '#client/components/DataTable.vue'
-import Button from '#client/components/Button.vue'
-import Badge from '#client/components/ui/badge/Badge.vue'
 
 interface Migration {
     name: string
@@ -63,12 +59,10 @@ const columns = defineColumns<Migration>([
         id: 'executedAt',
         label: $t('Executed At'),
         field: row => row.executedAt ? $dt(row.executedAt) : $t('N/A'),
-        width: 200,
     },
     {
         id: 'actions',
         label: '',
-        width: 150,
     },
 ])
 
@@ -76,7 +70,7 @@ async function load() {
     loading.value = true
 
     const query = source.value ? `?source=${encodeURIComponent(source.value)}` : ''
-    const [error, data] = await $fetch.try(`/api/migrations${query}`)
+    const [error, data] = await fetcher.try(`/api/migrations${query}`)
 
     if (error) {
         toast.error($t('Failed to load migrations'))
@@ -125,7 +119,7 @@ async function migrate(data?: MigratePayload) {
 }
 
 async function rollback(data?: MigratePayload) {
-    const [error] = await $fetch.try('/api/migrations/rollback', {
+    const [error] = await fetcher.try('/api/migrations/rollback', {
         method: 'POST',
         data
     })
@@ -140,7 +134,7 @@ async function rollback(data?: MigratePayload) {
 }
 
 async function fresh(data?: MigratePayload) {
-    const [error] = await $fetch.try('/api/migrations/fresh', {
+    const [error] = await fetcher.try('/api/migrations/fresh', {
         method: 'POST',
         data
     })
@@ -241,7 +235,10 @@ onMounted(load)
                         variant="outline"
                         size="icon"
                     >
-                        <EllipsisVertical class="size-4" />
+                        <ZIcon
+                            name="EllipsisVertical"
+                            class="size-4"
+                        />
                     </Button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent

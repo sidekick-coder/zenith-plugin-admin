@@ -1,7 +1,14 @@
 <script lang="ts" setup>
-import { ZButton, Card, CardHeader, CardFooter, CardTitle, CardDescription } from '@sidekick-coder/zenith-kit/components'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
+import {
+    Card,
+    CardDescription,
+    CardFooter,
+    CardHeader,
+    CardTitle,
+    PageSubtitle,
+    PageTitle,
+    ZButton,
+} from '@sidekick-coder/zenith-kit/components'
 </script>
 <template>
     <form class="space-y-4 py-2">

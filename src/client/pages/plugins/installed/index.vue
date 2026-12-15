@@ -153,7 +153,7 @@ async function apply() {
         <template #row-actions="{ row }">
             <div class="flex justify-end gap-2">
                 <ZBtn
-                    :to="`/admin/plugins/${row.id}`"
+                    :to="`/admin/plugins/installed/${row.id}`"
                     variant="ghost"
                     size="icon"
                 >

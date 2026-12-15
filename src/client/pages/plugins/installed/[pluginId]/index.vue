@@ -3,15 +3,21 @@ import { ref, computed, defineAsyncComponent, onMounted } from 'vue'
 import { useRoute } from 'vue-router'
 import { useRouteQuery } from '@sidekick-coder/zenith-kit/components'
 import { fetcher, waitForServer } from '@sidekick-coder/zenith-kit/client'
-import { CardFooter, ZBtn, ZAlert } from '@sidekick-coder/zenith-kit/components'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
-import { Card, CardContent } from '#client/components/ui/card/index.ts'
-import { Tabs, TabsList, TabsTrigger } from '#client/components/ui/tabs/index.ts'
-import { Skeleton } from '#client/components/ui/skeleton/index.ts'
-import TextField from '#client/components/TextField.vue'
-import { $fetch } from '#client/utils/fetcher.ts'
-import TabsContent from '#client/components/ui/tabs/TabsContent.vue'
+import {
+    Card,
+    CardContent,
+    CardFooter,
+    PageSubtitle,
+    PageTitle,
+    Skeleton,
+    Tabs,
+    TabsContent,
+    TabsList,
+    TabsTrigger,
+    TextField,
+    ZAlert,
+    ZBtn,
+} from '@sidekick-coder/zenith-kit/components'
 
 const route = useRoute()
 const pluginId = computed(() => route.params.pluginId as string)
@@ -25,16 +31,6 @@ const tabs: any[] = [
         id: 'about',
         label: $t('About'),
         component: defineAsyncComponent(() => import('#client/components/PluginAbout.vue')),
-    },
-    {
-        id: 'migrations',
-        label: $t('Migrations'),
-        component: defineAsyncComponent(() => import('#client/components/PluginMigrations.vue')),
-    },
-    {
-        id: 'seeders',
-        label: $t('Seeders'),
-        component: defineAsyncComponent(() => import('#client/components/PluginSeeders.vue')),
     },
     {
         id: 'versions',
@@ -51,7 +47,7 @@ const tabs: any[] = [
 async function load() {
     loading.value = true
 
-    const [error, response] = await $fetch.try(`/api/plugins/${pluginId.value}`)
+    const [error, response] = await fetcher.try(`/api/plugins/${pluginId.value}`)
 
     if (error) {
         loading.value = false

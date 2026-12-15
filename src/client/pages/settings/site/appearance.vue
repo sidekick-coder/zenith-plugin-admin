@@ -1,13 +1,21 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted, ref, watch } from 'vue'
-import { toast } from 'vue-sonner'
-import { Card, CardContent, Icon, ZButton as Button, FormField, FormImageUploader, FormItem, FormLabel, FormMessage, FormSelect } from '@sidekick-coder/zenith-kit/components'
-import { cn, useForm } from '@sidekick-coder/zenith-kit/client'
+import {
+    Card,
+    CardContent,
+    FormField,
+    FormImageUploader,
+    FormItem,
+    FormLabel,
+    FormMessage,
+    FormSelect,
+    Icon,
+    PageSubtitle,
+    PageTitle,
+    ZButton as Button,
+} from '@sidekick-coder/zenith-kit/components'
+import { cn, fetcher, themeToCss, toast, useForm } from '@sidekick-coder/zenith-kit/client'
 
-import { themeToCss } from '@sidekick-coder/zenith-kit/client'
-import { $fetch } from '#client/utils/fetcher.ts'
-import PageTitle from '#client/components/PageTitle.vue'
-import PageSubtitle from '#client/components/PageSubtitle.vue'
 import ThemePreview from '#client/components/ThemePreview.vue'
 import { useFonts } from '#client/composables/useFonts.ts'
 import { useRadii } from '#client/composables/useRadii.ts'
@@ -46,7 +54,7 @@ function setPreview() {
 async function load() {
     loading.value = true
 
-    const [error, response] = await $fetch.try<any>('/api/config/branding')
+    const [error, response] = await fetcher.try<any>('/api/config/branding')
 
     if (error) {
         loading.value = false
@@ -74,7 +82,7 @@ async function load() {
 const onSubmit = handleSubmit(async (data) => {
     saving.value = true
 
-    const [error] = await $fetch.try('/api/config/branding', {
+    const [error] = await fetcher.try('/api/config/branding', {
         method: 'PUT',
         data,
     })
