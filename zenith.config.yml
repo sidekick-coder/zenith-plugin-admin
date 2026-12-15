@@ -1,0 +1,6 @@
+id: 01M9XFSHPQJBD2T0NP1PZNN6M1
+name: admin
+description: zenith admin dashboard
+dependencies:
+  - repository: "@sidekick-coder/zenith-plugin-design"
+
