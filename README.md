@@ -1,3 +1,3 @@
-# Starter Template 
+# admin
 
-zenith plugin template
+zenith admin dashboard
