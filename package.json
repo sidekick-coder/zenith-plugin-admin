@@ -1,6 +1,6 @@
 {
-    "name": "zenith-plugin-starter",
-    "description": "A starter template for creating a Zenith plugin.",
+    "name": "@sidekick-coder/zenith-plugin-admin",
+    "description": "zenith admin dashboard",
     "version": "0.0.1",
     "scripts": {
         "start": "NODE_ENV=production zenith serve",
