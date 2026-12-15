@@ -1,0 +1,1 @@
+import e from"node:path";import{definePlugin as t}from"@sidekick-coder/zenith-kit/shared";import{emmitter as n}from"@sidekick-coder/zenith-kit/server";var r=t(async()=>{await n.addSource({id:`authentication`,directory:e.resolve(import.meta.dirname,`events`)})});export{r as default};

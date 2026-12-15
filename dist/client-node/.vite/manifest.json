@@ -1,0 +1,195 @@
+{
+  "_AdminService-BkqLVp-J.mjs": {
+    "file": "AdminService-BkqLVp-J.mjs",
+    "name": "AdminService"
+  },
+  "_Logo-BdW5tp9a.mjs": {
+    "file": "Logo-BdW5tp9a.mjs",
+    "name": "Logo"
+  },
+  "src/client/components/PluginAbout.vue": {
+    "file": "PluginAbout-CquV3gGF.mjs",
+    "name": "PluginAbout",
+    "src": "src/client/components/PluginAbout.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/components/PluginAdvanced.vue": {
+    "file": "PluginAdvanced-DUYmbfgn.mjs",
+    "name": "PluginAdvanced",
+    "src": "src/client/components/PluginAdvanced.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/components/PluginVersions.vue": {
+    "file": "PluginVersions-D6EksecG.mjs",
+    "name": "PluginVersions",
+    "src": "src/client/components/PluginVersions.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/events/layouts.ts": {
+    "file": "layouts-DWTvin5r.mjs",
+    "name": "layouts",
+    "src": "src/client/events/layouts.ts",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "src/client/layouts/AdminLayout.vue"
+    ]
+  },
+  "src/client/events/menuItems.ts": {
+    "file": "menuItems-DCRvW1MX.mjs",
+    "name": "menuItems",
+    "src": "src/client/events/menuItems.ts",
+    "isDynamicEntry": true
+  },
+  "src/client/events/routes.ts": {
+    "file": "routes-CvMVGw99.mjs",
+    "name": "routes",
+    "src": "src/client/events/routes.ts",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "src/client/pages/errors/404.vue",
+      "src/client/pages/errors/[custom].vue",
+      "src/client/pages/index.vue",
+      "src/client/pages/migrations/index.vue",
+      "src/client/pages/plugins/install-bundle.vue",
+      "src/client/pages/plugins/install-git.vue",
+      "src/client/pages/plugins/install.vue",
+      "src/client/pages/plugins/installed/[pluginId]/index.vue",
+      "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue",
+      "src/client/pages/plugins/installed/[pluginId]/update-git.vue",
+      "src/client/pages/plugins/installed/[pluginId]/update.vue",
+      "src/client/pages/plugins/installed/index.vue",
+      "src/client/pages/plugins/marketplace/[pluginId].vue",
+      "src/client/pages/plugins/marketplace.vue",
+      "src/client/pages/seeders/index.vue"
+    ]
+  },
+  "src/client/events/service.ts": {
+    "file": "service-BfqsMm-3.mjs",
+    "name": "service",
+    "src": "src/client/events/service.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_AdminService-BkqLVp-J.mjs"
+    ]
+  },
+  "src/client/index.ts": {
+    "file": "index.mjs",
+    "name": "index",
+    "src": "src/client/index.ts",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/client/events/layouts.ts",
+      "src/client/events/menuItems.ts",
+      "src/client/events/routes.ts",
+      "src/client/events/service.ts"
+    ]
+  },
+  "src/client/layouts/AdminLayout.vue": {
+    "file": "AdminLayout-DzvkhgZA.mjs",
+    "name": "AdminLayout",
+    "src": "src/client/layouts/AdminLayout.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_AdminService-BkqLVp-J.mjs",
+      "_Logo-BdW5tp9a.mjs"
+    ]
+  },
+  "src/client/pages/errors/404.vue": {
+    "file": "404-THQzEjqR.mjs",
+    "name": "404",
+    "src": "src/client/pages/errors/404.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/errors/[custom].vue": {
+    "file": "_custom_-CMaC9hMB.mjs",
+    "name": "_custom_",
+    "src": "src/client/pages/errors/[custom].vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/index.vue": {
+    "file": "pages-BuwPncS_.mjs",
+    "name": "pages",
+    "src": "src/client/pages/index.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_Logo-BdW5tp9a.mjs"
+    ]
+  },
+  "src/client/pages/migrations/index.vue": {
+    "file": "migrations-C19YoS1f.mjs",
+    "name": "migrations",
+    "src": "src/client/pages/migrations/index.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/install-bundle.vue": {
+    "file": "install-bundle-BNTjaFM4.mjs",
+    "name": "install-bundle",
+    "src": "src/client/pages/plugins/install-bundle.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/install-git.vue": {
+    "file": "install-git-B6H7iBC7.mjs",
+    "name": "install-git",
+    "src": "src/client/pages/plugins/install-git.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/install.vue": {
+    "file": "install-BE2jyC2O.mjs",
+    "name": "install",
+    "src": "src/client/pages/plugins/install.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/installed/[pluginId]/index.vue": {
+    "file": "_pluginId_-Bg1EH8LW.mjs",
+    "name": "_pluginId_",
+    "src": "src/client/pages/plugins/installed/[pluginId]/index.vue",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "src/client/components/PluginAbout.vue",
+      "src/client/components/PluginVersions.vue",
+      "src/client/components/PluginAdvanced.vue"
+    ]
+  },
+  "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue": {
+    "file": "update-bundle-CvbN-Qjb.mjs",
+    "name": "update-bundle",
+    "src": "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/installed/[pluginId]/update-git.vue": {
+    "file": "update-git-BxbIUb2u.mjs",
+    "name": "update-git",
+    "src": "src/client/pages/plugins/installed/[pluginId]/update-git.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/installed/[pluginId]/update.vue": {
+    "file": "update-CcmK6d1B.mjs",
+    "name": "update",
+    "src": "src/client/pages/plugins/installed/[pluginId]/update.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/installed/index.vue": {
+    "file": "installed-C1Hjw-NK.mjs",
+    "name": "installed",
+    "src": "src/client/pages/plugins/installed/index.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/marketplace.vue": {
+    "file": "marketplace-zPJ71Idd.mjs",
+    "name": "marketplace",
+    "src": "src/client/pages/plugins/marketplace.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/plugins/marketplace/[pluginId].vue": {
+    "file": "_pluginId_-dD320faC.mjs",
+    "name": "_pluginId_",
+    "src": "src/client/pages/plugins/marketplace/[pluginId].vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/seeders/index.vue": {
+    "file": "seeders-BYhKdog6.mjs",
+    "name": "seeders",
+    "src": "src/client/pages/seeders/index.vue",
+    "isDynamicEntry": true
+  }
+}
