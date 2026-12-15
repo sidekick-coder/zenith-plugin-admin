@@ -37,7 +37,7 @@
         "#shared/*": "./src/shared/*"
     },
     "dependencies": {
-        "@sidekick-coder/zenith-kit": "^0.5.6",
+        "@sidekick-coder/zenith-kit": "^0.6.1",
         "kysely": "^0.29.9",
         "valibot": "^1.5.0"
     },
