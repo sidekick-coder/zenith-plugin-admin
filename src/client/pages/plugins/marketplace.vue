@@ -4,28 +4,10 @@ import { Card, CardContent, CardHeader, CardTitle, CardFooter, ZButton } from '@
 import { ZIcon as Icon, PageTitle, PageSubtitle, Badge } from '@sidekick-coder/zenith-kit/components'
 import { fetcher } from '@sidekick-coder/zenith-kit/client'
 
-interface MarketplaceItem {
-    repository: string
-    branch: string
-    hash?: string
-    version?: string
-    name?: string
-    description?: string
-    repository_name?: string
-    error?: string
-    zenithConfig?: {
-        id?: string
-    }
-}
-
-interface MarketplaceResponse {
-    items: MarketplaceItem[]
-}
-
-const items = ref<MarketplaceItem[]>([])
+const items = ref<any[]>([])
 const loading = ref(false)
 
-function pluginPath(item: MarketplaceItem) {
+function pluginPath(item: any) {
     const id = item.zenithConfig?.id || item.name || item.repository_name || item.repository
 
     return `/admin/plugins/marketplace/${encodeURIComponent(id)}`
@@ -34,7 +16,7 @@ function pluginPath(item: MarketplaceItem) {
 async function load() {
     loading.value = true
 
-    const [error, response] = await fetcher.try<MarketplaceResponse>('/api/plugins/marketplace')
+    const [error, response] = await fetcher.try('/api/plugins/marketplace')
 
     loading.value = false
 
@@ -42,7 +24,7 @@ async function load() {
         return
     }
 
-    items.value = response.items
+    items.value = response
 }
 
 onMounted(load)

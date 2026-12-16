@@ -20,4 +20,16 @@ export default defineListener('admin:registered', ({ admin }) => {
         group: 'plugins',
     })
 
+    admin.menu.addGroup({
+        id: 'system',
+        label: 'System',
+    })
+
+    admin.menu.add({
+        label: 'Settings',
+        icon: 'Settings',
+        to: '/admin/system/settings',
+        group: 'system',
+    })
+
 })
