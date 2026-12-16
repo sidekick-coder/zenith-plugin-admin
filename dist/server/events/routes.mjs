@@ -1,0 +1,1 @@
+import{defineListener as e}from"@sidekick-coder/zenith-kit/server";var t=e(`router:registered`,({router:e})=>{});export{t as default};

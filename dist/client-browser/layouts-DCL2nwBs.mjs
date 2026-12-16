@@ -3,7 +3,7 @@ import { r as e } from "./index.es-BfV3zMXB.mjs";
 var t = e("layout:registered", ({ layout: e }) => {
 	e.add({
 		id: "admin",
-		component: () => import("./AdminLayout-9KcM6iEI.mjs")
+		component: () => import("./AdminLayout-ojFOn1Yd.mjs")
 	});
 });
 export { t as default };

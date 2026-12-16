@@ -26,7 +26,7 @@
     "isDynamicEntry": true
   },
   "src/client/events/layouts.ts": {
-    "file": "layouts-DWTvin5r.mjs",
+    "file": "layouts-BjAtlfs-.mjs",
     "name": "layouts",
     "src": "src/client/events/layouts.ts",
     "isDynamicEntry": true,
@@ -85,7 +85,7 @@
     ]
   },
   "src/client/layouts/AdminLayout.vue": {
-    "file": "AdminLayout-DzvkhgZA.mjs",
+    "file": "AdminLayout-Dyc1GfC8.mjs",
     "name": "AdminLayout",
     "src": "src/client/layouts/AdminLayout.vue",
     "isDynamicEntry": true,

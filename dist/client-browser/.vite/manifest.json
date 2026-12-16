@@ -61,7 +61,7 @@
     ]
   },
   "src/client/events/layouts.ts": {
-    "file": "layouts-CdpfwciJ.mjs",
+    "file": "layouts-DCL2nwBs.mjs",
     "name": "layouts",
     "src": "src/client/events/layouts.ts",
     "isDynamicEntry": true,
@@ -119,7 +119,7 @@
     ]
   },
   "src/client/index.ts": {
-    "file": "zenith-plugin-starter.mjs",
+    "file": "zenith-plugin-admin.mjs",
     "name": "index",
     "src": "src/client/index.ts",
     "isEntry": true,
@@ -135,7 +135,7 @@
     ]
   },
   "src/client/layouts/AdminLayout.vue": {
-    "file": "AdminLayout-9KcM6iEI.mjs",
+    "file": "AdminLayout-ojFOn1Yd.mjs",
     "name": "AdminLayout",
     "src": "src/client/layouts/AdminLayout.vue",
     "isDynamicEntry": true,

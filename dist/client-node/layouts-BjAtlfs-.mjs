@@ -3,7 +3,7 @@ import { defineListener as e } from "@sidekick-coder/zenith-kit/client";
 var t = e("layout:registered", ({ layout: e }) => {
 	e.add({
 		id: "admin",
-		component: () => import("./AdminLayout-DzvkhgZA.mjs")
+		component: () => import("./AdminLayout-Dyc1GfC8.mjs")
 	});
 });
 export { t as default };

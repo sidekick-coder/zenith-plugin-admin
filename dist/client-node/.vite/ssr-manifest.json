@@ -1,9 +1,9 @@
 {
   "src/client/components/AdminLayoutMenu.vue": [
-    "/AdminLayout-DzvkhgZA.mjs"
+    "/AdminLayout-Dyc1GfC8.mjs"
   ],
   "src/client/components/AdminLayoutMenu.vue?vue&type=script&setup=true&lang.ts": [
-    "/AdminLayout-DzvkhgZA.mjs"
+    "/AdminLayout-Dyc1GfC8.mjs"
   ],
   "src/client/components/Logo.vue": [
     "/Logo-BdW5tp9a.mjs"
@@ -36,7 +36,7 @@
     "/PluginVersions-D6EksecG.mjs"
   ],
   "src/client/events/layouts.ts": [
-    "/layouts-DWTvin5r.mjs"
+    "/layouts-BjAtlfs-.mjs"
   ],
   "src/client/events/menuItems.ts": [
     "/menuItems-DCRvW1MX.mjs"
@@ -48,14 +48,14 @@
     "/service-BfqsMm-3.mjs"
   ],
   "src/client/facades/admin.ts": [
-    "/AdminLayout-DzvkhgZA.mjs"
+    "/AdminLayout-Dyc1GfC8.mjs"
   ],
   "src/client/index.ts": [],
   "src/client/layouts/AdminLayout.vue": [
-    "/AdminLayout-DzvkhgZA.mjs"
+    "/AdminLayout-Dyc1GfC8.mjs"
   ],
   "src/client/layouts/AdminLayout.vue?vue&type=script&setup=true&lang.ts": [
-    "/AdminLayout-DzvkhgZA.mjs"
+    "/AdminLayout-Dyc1GfC8.mjs"
   ],
   "src/client/pages/errors/404.vue": [
     "/404-THQzEjqR.mjs"
