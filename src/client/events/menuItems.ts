@@ -16,7 +16,7 @@ export default defineListener('admin:registered', ({ admin }) => {
     admin.menu.add({
         label: 'Marketplace',
         icon: 'ShoppingCart',
-        to: '/admin/plugins/marketplace',
+        to: '/admin/marketplace',
         group: 'plugins',
     })
 

@@ -36,7 +36,7 @@ const installing = ref(false)
 
 async function load() {
     const [error, response] = await fetcher.try<MarketplaceItem>(
-        `/api/plugins/marketplace/${pluginId.value}`,
+        `/api/plugins/marketplace/${encodeURIComponent(pluginId.value)}`
     )
 
     loading.value = false
@@ -98,12 +98,6 @@ onMounted(load)
             </div>
             <div class="flex shrink-0 gap-2">
                 <ZButton
-                    variant="outline"
-                    to="/admin/plugins/marketplace"
-                >
-                    {{ $t('Back') }}
-                </ZButton>
-                <ZButton
                     :loading="installing"
                     :disabled="Boolean(item.error)"
                     @click="install"
@@ -139,14 +133,6 @@ onMounted(load)
                     <dl class="space-y-4">
                         <div>
                             <dt class="text-xs text-muted-foreground">
-                                {{ $t('Branch') }}
-                            </dt>
-                            <dd class="mt-1 font-medium">
-                                {{ item.branch }}
-                            </dd>
-                        </div>
-                        <div>
-                            <dt class="text-xs text-muted-foreground">
                                 {{ $t('Version') }}
                             </dt>
                             <dd class="mt-1">
@@ -175,17 +161,19 @@ onMounted(load)
                     <CardTitle>{{ $t('README') }}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                    <div
-                        v-if="item.readme_html"
-                        class="space-y-4 text-sm leading-6 [&_a]:text-primary [&_a]:underline [&_h1]:text-2xl [&_h1]:font-semibold [&_h2]:text-xl [&_h2]:font-semibold [&_h3]:text-lg [&_h3]:font-semibold [&_li]:ml-5 [&_li]:list-disc [&_ol]:space-y-1 [&_p]:text-foreground [&_ul]:space-y-1"
-                        v-html="item.readme_html"
-                    />
-                    <p
-                        v-else
-                        class="text-sm text-muted-foreground"
-                    >
-                        {{ $t('No README available') }}
-                    </p>
+                    <div class="bg-muted rounded-md p-4 text-sm leading-relaxed">
+                        <div
+                            v-if="item.readme"
+                            class="whitespace-pre-line"
+                            v-html="item.readme"
+                        />
+                        <p
+                            v-else
+                            class="text-sm text-muted-foreground"
+                        >
+                            {{ $t('No README available') }}
+                        </p>
+                    </div>
                 </CardContent>
             </Card>
         </div>

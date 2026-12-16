@@ -8,9 +8,7 @@ const items = ref<any[]>([])
 const loading = ref(false)
 
 function pluginPath(item: any) {
-    const id = item.zenithConfig?.id || item.name || item.repository_name || item.repository
-
-    return `/admin/plugins/marketplace/${encodeURIComponent(id)}`
+    return `/admin/marketplace/${encodeURIComponent(item.repository)}`
 }
 
 async function load() {
