@@ -1,16 +1,12 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-import type { MenuItem } from '@sidekick-coder/zenith-kit/client'
+import { ref, resolveComponent } from 'vue'
 import { parseTo, useCookie } from '@sidekick-coder/zenith-kit/client'
-import { RouterLink } from 'vue-router'
 import {
     SidebarGroup,
     SidebarGroupLabel,
     SidebarMenu,
     SidebarMenuItem,
     SidebarMenuButton,
-    SidebarMenuSubItem,
-    SidebarMenuSub
 } from '@sidekick-coder/zenith-kit/components'
 import {
     Collapsible,
@@ -27,6 +23,8 @@ import {
 } from '@sidekick-coder/zenith-kit/components'
 import admin from '#client/facades/admin.js'
 import type { MenuGroupMounted } from '#client/services/MenuService.ts'
+
+const RouterLink = resolveComponent('RouterLink')
 
 defineProps({
     open: {

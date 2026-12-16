@@ -3,7 +3,7 @@
     "description": "zenith admin dashboard",
     "version": "0.0.1",
     "scripts": {
-        "start": "NODE_ENV=production zenith serve",
+        "start": "NODE_ENV=production zenith-server",
         "dev": "zenith-server -w",
         "lint": "eslint",
         "build": "npm-run-all build:server build:client-node build:client-browser",
