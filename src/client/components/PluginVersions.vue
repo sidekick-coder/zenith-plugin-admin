@@ -62,7 +62,7 @@ async function loadVersion() {
         selected.value = branches.value[0].branch
     }
 
-    const [error, response] = await fetcher.try(`/api/plugins/${props.plugin.id}/version`)
+    const [error, response] = await fetcher.try(`/api/plugins/installed/${props.plugin.id}/version`)
 
     if (error) return
 
@@ -82,7 +82,7 @@ async function loadCommits() {
         branch: selected.value,
     }
 
-    const [error, response] = await fetcher.try(`/api/plugins/${props.plugin.id}/git/commits`, { query })
+    const [error, response] = await fetcher.try(`/api/plugins/installed/${props.plugin.id}/git/commits`, { query })
 
     if (error) {
         loading.value = false
@@ -105,7 +105,7 @@ function goToPage(p: number) {
 }
 
 async function checkout(commit: GitCommitEntity) {
-    const [error] = await fetcher.try(`/api/plugins/${props.plugin.id}/checkout`, {
+    const [error] = await fetcher.try(`/api/plugins/installed/${props.plugin.id}/checkout`, {
         method: 'POST',
         data: {
             commit_hash: commit.hash,

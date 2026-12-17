@@ -28,7 +28,7 @@ const { handleSubmit } = useForm(schema)
 const onSubmit = handleSubmit(async (payload) => {
     saving.value = true
 
-    const [error] = await fetcher.try(`/api/plugins/${pluginId}/update-bundle`, {
+    const [error] = await fetcher.try(`/api/plugins/installed/${pluginId}/update-bundle`, {
         method: 'POST',
         body: payload.file,
     })

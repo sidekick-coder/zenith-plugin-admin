@@ -31,7 +31,7 @@ async function install() {
 
     isInstalling.value = true
 
-    const [error] = await fetcher.try(`/api/plugins/${plugin.value.id}/npm-install`, { method: 'POST' })
+    const [error] = await fetcher.try(`/api/plugins/installed/${plugin.value.id}/npm-install`, { method: 'POST' })
 
     if (error) {
         isInstalling.value = false
@@ -46,7 +46,7 @@ async function install() {
 
 async function uninstall(data: any) {
 
-    const [error] = await fetcher.try(`/api/plugins/${plugin.value.id}/uninstall`, {
+    const [error] = await fetcher.try(`/api/plugins/installed/${plugin.value.id}/uninstall`, {
         method: 'DELETE',
         data
     })
@@ -68,7 +68,7 @@ async function build() {
 
     isBuilding.value = true
 
-    const [error] = await fetcher.try(`/api/plugins/${plugin.value.id}/npm-build`, { method: 'POST' })
+    const [error] = await fetcher.try(`/api/plugins/installed/${plugin.value.id}/npm-build`, { method: 'POST' })
 
     if (error) {
         isBuilding.value = false
@@ -82,7 +82,7 @@ async function build() {
 }
 
 async function developmentMode() {
-    const [error] = await fetcher.try(`/api/plugins/${plugin.value.id}/configure`, {
+    const [error] = await fetcher.try(`/api/plugins/installed/${plugin.value.id}/configure`, {
         method: 'POST',
         data: { development_mode: !plugin.value.developmentMode }
     })
@@ -152,14 +152,14 @@ async function developmentMode() {
                 <Button
                     :disabled="isBuilding"
                     :loading="isBuilding"
-                    :to="`/admin/plugins/${plugin.id}/update-git`"
+                    :to="`/admin/plugins/installed/${plugin.id}/update-git`"
                 >
                     GIT
                 </Button>
                 <Button
                     :disabled="isBuilding"
                     :loading="isBuilding"
-                    :to="`/admin/plugins/${plugin.id}/update-bundle`"
+                    :to="`/admin/plugins/installed/${plugin.id}/update-bundle`"
                 >
                     Bundle
                 </Button>

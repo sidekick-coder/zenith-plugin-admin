@@ -30,7 +30,7 @@ const columns = defineColumns<PluginEntity>([
 async function load() {
     loading.value = true
 
-    const [error, response] = await fetcher.try('/api/plugins')
+    const [error, response] = await fetcher.try('/api/plugins/installed')
 
     if (error) {
         loading.value = false
@@ -63,7 +63,7 @@ function setPluginEnabled(id: string, enabled: boolean) {
 }
 
 async function apply() {
-    const [error] = await fetcher.try('/api/plugins/state', {
+    const [error] = await fetcher.try('/api/plugins/installed/state', {
         method: 'POST',
         data: items.value.map(item => ({
             id: item.id,

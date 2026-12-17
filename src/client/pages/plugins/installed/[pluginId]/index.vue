@@ -47,7 +47,7 @@ const tabs: any[] = [
 async function load() {
     loading.value = true
 
-    const [error, response] = await fetcher.try(`/api/plugins/${pluginId.value}`)
+    const [error, response] = await fetcher.try(`/api/plugins/installed/${pluginId.value}`)
 
     if (error) {
         loading.value = false
@@ -59,7 +59,7 @@ async function load() {
 }
 
 async function toggle() {
-    const [error] = await fetcher.try('/api/plugins/state', {
+    const [error] = await fetcher.try('/api/plugins/installed/state', {
         method: 'POST',
         data: {
             id: item.value.id,

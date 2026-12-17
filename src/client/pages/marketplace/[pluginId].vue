@@ -55,7 +55,7 @@ async function install() {
 
     installing.value = true
 
-    const [error] = await fetcher.try('/api/plugins/install', {
+    const [error] = await fetcher.try('/api/plugins/installed/install', {
         method: 'POST',
         data: {
             repository: item.value.repository,
