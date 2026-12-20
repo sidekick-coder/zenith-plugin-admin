@@ -38,6 +38,7 @@
     },
     "dependencies": {
         "@sidekick-coder/zenith-kit": "^0.6.1",
+        "@sidekick-coder/zenith-plugin-design": "file:../zenith-plugin-design",
         "kysely": "^0.29.9",
         "valibot": "^1.5.0"
     },
