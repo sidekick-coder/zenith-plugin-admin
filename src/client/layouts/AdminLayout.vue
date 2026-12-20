@@ -13,19 +13,19 @@ import {
     BreadcrumbPage,
     ZComponent
 } from '@sidekick-coder/zenith-kit/components'
-// import kitCss from '@sidekick-coder/zenith-kit/styles.css?url'
-import { makeUrl } from '@sidekick-coder/zenith-kit/client'
+import { defineFonts, defineTokenLink } from '@sidekick-coder/zenith-plugin-design/client'
 import css from '../assets/styles.css?url'
 import AdminLayoutMenu from '#client/components/AdminLayoutMenu.vue'
 import Logo from '#client/components/Logo.vue'
 
 defineOptions({ inheritAttrs: false, })
 
-defineLink({
+defineTokenLink({
     id: 'admin-tokens',
-    rel: 'stylesheet',
-    href: makeUrl('/api/design/tokens.css', { query: { source: ['system:admin', 'custom'], }, }),
+    source: ['system:admin', 'custom'],
 })
+
+defineFonts({ context: ['system:admin', 'admin'], })
 
 defineLink({
     id: 'zenith-plugin-admin',

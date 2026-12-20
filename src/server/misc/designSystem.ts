@@ -4,6 +4,8 @@ export default defineSystem({
     id: 'admin',
     name: 'Admin',
     tokens: { 
+        'admin-font-sans': 'literal:Arial, sans-serif',
+
         'admin-background': 'ref:background',
         'admin-foreground': 'ref:foreground',
 
