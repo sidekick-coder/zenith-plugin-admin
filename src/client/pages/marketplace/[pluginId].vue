@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
-import { useRoute } from 'vue-router'
 import { waitForServer } from '@sidekick-coder/zenith-kit/client'
 import {
     Card,
@@ -10,32 +9,20 @@ import {
     PageSubtitle,
     PageTitle,
     Skeleton,
-    ZButton,
+    ZBtn as ZButton,
     ZIcon as Icon,
 } from '@sidekick-coder/zenith-kit/components'
-import { fetcher, toast } from '@sidekick-coder/zenith-kit/client'
-
-interface MarketplaceItem {
-    repository: string
-    branch: string
-    hash?: string
-    version?: string
-    name?: string
-    description?: string
-    repository_name?: string
-    readme_html?: string
-    zenithConfig?: unknown
-    error?: string
-}
+import { fetcher, toast, useRoute } from '@sidekick-coder/zenith-kit/client'
+import type { MarketplacePluginSchema  } from '@sidekick-coder/zenith-kit/shared'
 
 const route = useRoute()
 const pluginId = computed(() => route.params.pluginId as string)
-const item = ref<MarketplaceItem>()
+const item = ref<MarketplacePluginSchema>()
 const loading = ref(true)
 const installing = ref(false)
 
 async function load() {
-    const [error, response] = await fetcher.try<MarketplaceItem>(
+    const [error, response] = await fetcher.try<MarketplacePluginSchema>(
         `/api/plugins/marketplace/${encodeURIComponent(pluginId.value)}`
     )
 
@@ -53,7 +40,15 @@ async function install() {
         return
     }
 
+    const branch = item.value.branches.find(b => b.main)
+
+    if (!branch) {
+        toast.error($t('No main branch found for this plugin'))
+        return
+    }
+
     installing.value = true
+
 
     const [error] = await fetcher.try('/api/plugins/installed/install', {
         method: 'POST',

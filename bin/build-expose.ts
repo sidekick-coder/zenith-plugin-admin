@@ -22,7 +22,7 @@ async function main(){
     await vite({
         name: 'expose',
         index: 'src/client/expose.ts',
-        folders: ['src/client/utils'],
+        folders: ['src/client/facades', 'src/client/contracts'],
         outDir: 'dist/expose-client',
         externals: ['@sidekick-coder/zenith-kit'],
     })

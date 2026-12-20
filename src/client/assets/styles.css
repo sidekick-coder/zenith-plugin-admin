@@ -1,0 +1,51 @@
+/* @import '@sidekick-coder/zenith-kit/styles.css'; */
+@import "tailwindcss" source(none);
+@import "./theme.css";
+
+@source "../components";
+@source "../pages";
+@source "../layouts";
+
+/* @source "@sidekick-coder/zenith-kit/dist/components"; */
+
+@source "../../../node_modules/@sidekick-coder/zenith-kit/dist/**/*.{js,ts}";
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply font-sans bg-background text-foreground;
+    }
+
+    button,
+    a {
+        @apply cursor-pointer;
+    }
+
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: var(--foreground) var(--background);
+    }
+
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: var(--background);
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: var(--foreground);
+        border-radius: 4px;
+        border: 2px solid var(--background);
+    }
+
+    ::-webkit-scrollbar-corner {
+        background: var(--background);
+    }
+}
+

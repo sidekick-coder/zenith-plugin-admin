@@ -1,0 +1,46 @@
+@import "@sidekick-coder/zenith-kit/theme.css";
+
+:root {
+    --background: var(--background, oklch(1 0 0));
+    --foreground: var(--foreground, oklch(0.141 0.005 285.823));
+
+    --card: var(--raised, oklch(1 0 0));
+    --card-foreground: var(--raised-foreground, oklch(0.141 0.005 285.823));
+
+    --popover: var(--sunken, oklch(1 0 0));
+    --popover-foreground: var(--sunken-foreground, oklch(0.141 0.005 285.823));
+
+    --primary: var(--primary, oklch(0.21 0.006 285.885));
+    --primary-foreground: var(--primary-foreground, oklch(0.985 0 0));
+
+    --secondary: var(--secondary, oklch(0.967 0.001 286.375));
+    --secondary-foreground: var(--secondary-foreground, oklch(0.21 0.006 285.885));
+
+    --muted: var(--muted, oklch(0.967 0.001 286.375));
+    --muted-foreground: var(--muted-foreground, oklch(0.552 0.016 285.938));
+
+    --accent: var(--accent,  oklch(0.967 0.001 286.375));
+    --accent-foreground: var(--accent-foreground, oklch(0.21 0.006 285.885));
+
+    --destructive: var(--danger, oklch(0.577 0.245 27.325));
+    --destructive-foreground: var(--danger-foreground, oklch(0.577 0.245 27.325));
+
+    --border: var(--border, oklch(0.92 0.004 286.32));
+    --input: var(--input, oklch(0.92 0.004 286.32));
+    --ring: var(--ring, oklch(0.705 0.015 286.067));
+
+    --radius: 0.625rem;
+
+    --sidebar: var(--sunken, oklch(0.985 0 0));
+    --sidebar-foreground: var(--sunken-foreground, oklch(0.141 0.005 285.823));
+
+    --sidebar-primary: var(--primary, oklch(0.21 0.006 285.885));
+    --sidebar-primary-foreground: var(--primary-foreground, oklch(0.985 0 0));
+
+    --sidebar-accent: var(--accent, oklch(0.967 0.001 286.375));
+    --sidebar-accent-foreground: var(--accent-foreground, oklch(0.21 0.006 285.885));
+
+    --sidebar-border: var(--border, oklch(0.92 0.004 286.32));
+    --sidebar-ring: var(--ring, oklch(0.705 0.015 286.067));
+}
+

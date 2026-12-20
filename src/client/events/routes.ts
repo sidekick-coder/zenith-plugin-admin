@@ -15,10 +15,9 @@ export default defineListener('router:registered', ({ router }) => {
         ],
     })
 
-    router.vueRouter.addRoute({
+    router.addRoute({
         path: '/admin/:pathMatch(.*)*',
         component: () => import('../pages/errors/404.vue'),
         meta: { layout: 'admin', },
     })
-
 })
