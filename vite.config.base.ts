@@ -3,6 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
+    base: '/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor',
     define: { 'process.env': { NODE_ENV: 'production', } },
     plugins: [
         vue({
