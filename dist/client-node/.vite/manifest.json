@@ -14,19 +14,19 @@
     "isDynamicEntry": true
   },
   "src/client/components/PluginAdvanced.vue": {
-    "file": "PluginAdvanced-DUYmbfgn.mjs",
+    "file": "PluginAdvanced-Cd4drCZA.mjs",
     "name": "PluginAdvanced",
     "src": "src/client/components/PluginAdvanced.vue",
     "isDynamicEntry": true
   },
   "src/client/components/PluginVersions.vue": {
-    "file": "PluginVersions-D6EksecG.mjs",
+    "file": "PluginVersions-BIR-fzbL.mjs",
     "name": "PluginVersions",
     "src": "src/client/components/PluginVersions.vue",
     "isDynamicEntry": true
   },
   "src/client/events/layouts.ts": {
-    "file": "layouts-BjAtlfs-.mjs",
+    "file": "layouts-CLb9rkC_.mjs",
     "name": "layouts",
     "src": "src/client/events/layouts.ts",
     "isDynamicEntry": true,
@@ -35,13 +35,13 @@
     ]
   },
   "src/client/events/menuItems.ts": {
-    "file": "menuItems-DCRvW1MX.mjs",
+    "file": "menuItems-CXnwG0CQ.mjs",
     "name": "menuItems",
     "src": "src/client/events/menuItems.ts",
     "isDynamicEntry": true
   },
   "src/client/events/routes.ts": {
-    "file": "routes-CvMVGw99.mjs",
+    "file": "routes-BWzQU6TI.mjs",
     "name": "routes",
     "src": "src/client/events/routes.ts",
     "isDynamicEntry": true,
@@ -49,6 +49,8 @@
       "src/client/pages/errors/404.vue",
       "src/client/pages/errors/[custom].vue",
       "src/client/pages/index.vue",
+      "src/client/pages/marketplace/[pluginId].vue",
+      "src/client/pages/marketplace/index.vue",
       "src/client/pages/migrations/index.vue",
       "src/client/pages/plugins/install-bundle.vue",
       "src/client/pages/plugins/install-git.vue",
@@ -58,9 +60,8 @@
       "src/client/pages/plugins/installed/[pluginId]/update-git.vue",
       "src/client/pages/plugins/installed/[pluginId]/update.vue",
       "src/client/pages/plugins/installed/index.vue",
-      "src/client/pages/plugins/marketplace/[pluginId].vue",
-      "src/client/pages/plugins/marketplace.vue",
-      "src/client/pages/seeders/index.vue"
+      "src/client/pages/seeders/index.vue",
+      "src/client/pages/system/settings.vue"
     ]
   },
   "src/client/events/service.ts": {
@@ -85,13 +86,16 @@
     ]
   },
   "src/client/layouts/AdminLayout.vue": {
-    "file": "AdminLayout-Dyc1GfC8.mjs",
+    "file": "AdminLayout-4BSiubdH.mjs",
     "name": "AdminLayout",
     "src": "src/client/layouts/AdminLayout.vue",
     "isDynamicEntry": true,
     "imports": [
       "_AdminService-BkqLVp-J.mjs",
       "_Logo-BdW5tp9a.mjs"
+    ],
+    "assets": [
+      "styles.css"
     ]
   },
   "src/client/pages/errors/404.vue": {
@@ -115,6 +119,18 @@
       "_Logo-BdW5tp9a.mjs"
     ]
   },
+  "src/client/pages/marketplace/[pluginId].vue": {
+    "file": "_pluginId_-DR4BMvnI.mjs",
+    "name": "_pluginId_",
+    "src": "src/client/pages/marketplace/[pluginId].vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/marketplace/index.vue": {
+    "file": "marketplace-yyKaJQ1k.mjs",
+    "name": "marketplace",
+    "src": "src/client/pages/marketplace/index.vue",
+    "isDynamicEntry": true
+  },
   "src/client/pages/migrations/index.vue": {
     "file": "migrations-C19YoS1f.mjs",
     "name": "migrations",
@@ -122,13 +138,13 @@
     "isDynamicEntry": true
   },
   "src/client/pages/plugins/install-bundle.vue": {
-    "file": "install-bundle-BNTjaFM4.mjs",
+    "file": "install-bundle-Bf4ncckh.mjs",
     "name": "install-bundle",
     "src": "src/client/pages/plugins/install-bundle.vue",
     "isDynamicEntry": true
   },
   "src/client/pages/plugins/install-git.vue": {
-    "file": "install-git-B6H7iBC7.mjs",
+    "file": "install-git-CrDNWWR9.mjs",
     "name": "install-git",
     "src": "src/client/pages/plugins/install-git.vue",
     "isDynamicEntry": true
@@ -140,7 +156,7 @@
     "isDynamicEntry": true
   },
   "src/client/pages/plugins/installed/[pluginId]/index.vue": {
-    "file": "_pluginId_-Bg1EH8LW.mjs",
+    "file": "_pluginId_-CCMpg-sy.mjs",
     "name": "_pluginId_",
     "src": "src/client/pages/plugins/installed/[pluginId]/index.vue",
     "isDynamicEntry": true,
@@ -151,13 +167,13 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue": {
-    "file": "update-bundle-CvbN-Qjb.mjs",
+    "file": "update-bundle-Dd_1NzqG.mjs",
     "name": "update-bundle",
     "src": "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue",
     "isDynamicEntry": true
   },
   "src/client/pages/plugins/installed/[pluginId]/update-git.vue": {
-    "file": "update-git-BxbIUb2u.mjs",
+    "file": "update-git-CWEEnh1K.mjs",
     "name": "update-git",
     "src": "src/client/pages/plugins/installed/[pluginId]/update-git.vue",
     "isDynamicEntry": true
@@ -169,27 +185,21 @@
     "isDynamicEntry": true
   },
   "src/client/pages/plugins/installed/index.vue": {
-    "file": "installed-C1Hjw-NK.mjs",
+    "file": "installed-DCyhuDOd.mjs",
     "name": "installed",
     "src": "src/client/pages/plugins/installed/index.vue",
-    "isDynamicEntry": true
-  },
-  "src/client/pages/plugins/marketplace.vue": {
-    "file": "marketplace-zPJ71Idd.mjs",
-    "name": "marketplace",
-    "src": "src/client/pages/plugins/marketplace.vue",
-    "isDynamicEntry": true
-  },
-  "src/client/pages/plugins/marketplace/[pluginId].vue": {
-    "file": "_pluginId_-dD320faC.mjs",
-    "name": "_pluginId_",
-    "src": "src/client/pages/plugins/marketplace/[pluginId].vue",
     "isDynamicEntry": true
   },
   "src/client/pages/seeders/index.vue": {
     "file": "seeders-BYhKdog6.mjs",
     "name": "seeders",
     "src": "src/client/pages/seeders/index.vue",
+    "isDynamicEntry": true
+  },
+  "src/client/pages/system/settings.vue": {
+    "file": "settings-0qD-mnjB.mjs",
+    "name": "settings",
+    "src": "src/client/pages/system/settings.vue",
     "isDynamicEntry": true
   }
 }
