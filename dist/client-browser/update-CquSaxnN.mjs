@@ -25,7 +25,7 @@ var v = { class: "space-y-4 py-2" }, y = { class: "flex-1" }, b = { class: "flex
 			}), r(s(h), null, {
 				default: c(() => [r(s(d), {
 					type: "submit",
-					to: `/admin/plugins/${s(x)}/update-git`
+					to: `/admin/plugins/installed/${s(x)}/update-git`
 				}, {
 					default: c(() => [n(o(i.$t("Update")), 1)]),
 					_: 1
@@ -46,7 +46,7 @@ var v = { class: "space-y-4 py-2" }, y = { class: "flex-1" }, b = { class: "flex
 			}), r(s(h), null, {
 				default: c(() => [r(s(d), {
 					type: "submit",
-					to: `/admin/plugins/${s(x)}/update-bundle`
+					to: `/admin/plugins/installed/${s(x)}/update-bundle`
 				}, {
 					default: c(() => [n(o(i.$t("Update")), 1)]),
 					_: 1

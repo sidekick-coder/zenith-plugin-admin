@@ -51,7 +51,7 @@ var b = /*@__PURE__*/ n({
 						default: s((r, l, d, f) => {
 							if (l) l(u(a(v), {
 								type: "submit",
-								to: `/admin/plugins/${a(o)}/update-git`
+								to: `/admin/plugins/installed/${a(o)}/update-git`
 							}, {
 								default: s((t, r, a, o) => {
 									if (r) r(`${c(n.$t("Update"))}`);
@@ -61,7 +61,7 @@ var b = /*@__PURE__*/ n({
 							}, d, f));
 							else return [t(a(v), {
 								type: "submit",
-								to: `/admin/plugins/${a(o)}/update-git`
+								to: `/admin/plugins/installed/${a(o)}/update-git`
 							}, {
 								default: s(() => [e(i(n.$t("Update")), 1)]),
 								_: 1
@@ -81,7 +81,7 @@ var b = /*@__PURE__*/ n({
 					}), t(a(p), null, {
 						default: s(() => [t(a(v), {
 							type: "submit",
-							to: `/admin/plugins/${a(o)}/update-git`
+							to: `/admin/plugins/installed/${a(o)}/update-git`
 						}, {
 							default: s(() => [e(i(n.$t("Update")), 1)]),
 							_: 1
@@ -120,7 +120,7 @@ var b = /*@__PURE__*/ n({
 						default: s((r, l, d, f) => {
 							if (l) l(u(a(v), {
 								type: "submit",
-								to: `/admin/plugins/${a(o)}/update-bundle`
+								to: `/admin/plugins/installed/${a(o)}/update-bundle`
 							}, {
 								default: s((t, r, a, o) => {
 									if (r) r(`${c(n.$t("Update"))}`);
@@ -130,7 +130,7 @@ var b = /*@__PURE__*/ n({
 							}, d, f));
 							else return [t(a(v), {
 								type: "submit",
-								to: `/admin/plugins/${a(o)}/update-bundle`
+								to: `/admin/plugins/installed/${a(o)}/update-bundle`
 							}, {
 								default: s(() => [e(i(n.$t("Update")), 1)]),
 								_: 1
@@ -150,7 +150,7 @@ var b = /*@__PURE__*/ n({
 					}), t(a(p), null, {
 						default: s(() => [t(a(v), {
 							type: "submit",
-							to: `/admin/plugins/${a(o)}/update-bundle`
+							to: `/admin/plugins/installed/${a(o)}/update-bundle`
 						}, {
 							default: s(() => [e(i(n.$t("Update")), 1)]),
 							_: 1

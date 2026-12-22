@@ -79,7 +79,7 @@ var A = { class: "flex items-center gap-2" }, j = { class: "flex items-center ga
 				}, 8, ["disabled"]), s(h(C), {
 					variant: "outline",
 					disabled: W.value,
-					to: `/admin/plugins/${B.plugin.id}/update`
+					to: `/admin/plugins/installed/${B.plugin.id}/update`
 				}, {
 					default: _(() => [s(h(S), {
 						name: "Download",

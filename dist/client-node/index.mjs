@@ -7,7 +7,7 @@ var n = t(async () => {
 		files: /* #__PURE__ */ Object.assign({
 			"./events/layouts.ts": () => import("./layouts-CLb9rkC_.mjs"),
 			"./events/menuItems.ts": () => import("./menuItems-CXnwG0CQ.mjs"),
-			"./events/routes.ts": () => import("./routes-BWzQU6TI.mjs"),
+			"./events/routes.ts": () => import("./routes-LWoUMh57.mjs"),
 			"./events/service.ts": () => import("./service-BfqsMm-3.mjs")
 		})
 	});

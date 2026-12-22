@@ -17,7 +17,7 @@ var B = /*@__PURE__*/ o({
 			{
 				id: "versions",
 				label: $t("Versions"),
-				component: a(() => import("./PluginVersions-BIR-fzbL.mjs"))
+				component: a(() => import("./PluginVersions-Ca12XKKW.mjs"))
 			},
 			{
 				id: "advanced",

@@ -13,7 +13,7 @@ var w = { class: "flex-1" }, T = /* @__PURE__ */ i({
 				method: "POST",
 				body: e.file
 			});
-			t ? k.value = !1 : (p.success($t("Updated successfully")), await new Promise((e) => setTimeout(e, 800)), E.push(`/admin/plugins/${D}?tab=versions`));
+			t ? k.value = !1 : (p.success($t("Updated successfully")), await new Promise((e) => setTimeout(e, 800)), E.push(`/admin/plugins/installed/${D}?tab=versions`));
 		});
 		return (i, o) => (a(), e("form", {
 			class: "space-y-4 py-2",

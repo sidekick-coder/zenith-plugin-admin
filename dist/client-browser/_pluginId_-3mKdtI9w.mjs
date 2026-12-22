@@ -21,7 +21,7 @@ var I = {
 			{
 				id: "versions",
 				label: $t("Versions"),
-				component: c(() => import("./PluginVersions-BhjkQCB_.mjs"))
+				component: c(() => import("./PluginVersions-CqiW-pI0.mjs"))
 			},
 			{
 				id: "advanced",

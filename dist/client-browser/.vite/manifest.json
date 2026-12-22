@@ -1,7 +1,7 @@
 {
-  "/tmp/zenith-plugin-admin-release-8r6VMb/repository/src/client/assets/styles.css": {
+  "/tmp/zenith-plugin-admin-release-UimdJM/repository/src/client/assets/styles.css": {
     "file": "styles.css",
-    "src": "/tmp/zenith-plugin-admin-release-8r6VMb/repository/src/client/assets/styles.css"
+    "src": "/tmp/zenith-plugin-admin-release-UimdJM/repository/src/client/assets/styles.css"
   },
   "_AdminService-BnenS6db.mjs": {
     "file": "AdminService-BnenS6db.mjs",
@@ -55,7 +55,7 @@
     ]
   },
   "src/client/components/PluginVersions.vue": {
-    "file": "PluginVersions-BhjkQCB_.mjs",
+    "file": "PluginVersions-CqiW-pI0.mjs",
     "name": "PluginVersions",
     "src": "src/client/components/PluginVersions.vue",
     "isDynamicEntry": true,
@@ -86,7 +86,7 @@
     ]
   },
   "src/client/events/routes.ts": {
-    "file": "routes-CIfMQp8u.mjs",
+    "file": "routes-DgHse7UQ.mjs",
     "name": "routes",
     "src": "src/client/events/routes.ts",
     "isDynamicEntry": true,
@@ -244,7 +244,7 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/index.vue": {
-    "file": "_pluginId_-DG_Xk-pO.mjs",
+    "file": "_pluginId_-3mKdtI9w.mjs",
     "name": "_pluginId_",
     "src": "src/client/pages/plugins/installed/[pluginId]/index.vue",
     "isDynamicEntry": true,
@@ -259,7 +259,7 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue": {
-    "file": "update-bundle-D5LrX_IB.mjs",
+    "file": "update-bundle-BobuUMFw.mjs",
     "name": "update-bundle",
     "src": "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue",
     "isDynamicEntry": true,
@@ -270,7 +270,7 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/update-git.vue": {
-    "file": "update-git-CDIiUIq5.mjs",
+    "file": "update-git-DHJpTcvA.mjs",
     "name": "update-git",
     "src": "src/client/pages/plugins/installed/[pluginId]/update-git.vue",
     "isDynamicEntry": true,
@@ -281,7 +281,7 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/update.vue": {
-    "file": "update-CJaLEL-s.mjs",
+    "file": "update-CquSaxnN.mjs",
     "name": "update",
     "src": "src/client/pages/plugins/installed/[pluginId]/update.vue",
     "isDynamicEntry": true,

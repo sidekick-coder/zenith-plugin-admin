@@ -16,7 +16,7 @@ var T = /*@__PURE__*/ n({
 				method: "POST",
 				body: e.file
 			});
-			t ? O.value = !1 : (p.success($t("Updated successfully")), await new Promise((e) => setTimeout(e, 800)), T.push(`/admin/plugins/${E}?tab=versions`));
+			t ? O.value = !1 : (p.success($t("Updated successfully")), await new Promise((e) => setTimeout(e, 800)), T.push(`/admin/plugins/installed/${E}?tab=versions`));
 		}), (n, i, s, f) => {
 			i(`<form${u(r({ class: "space-y-4 py-2" }, f))}><div class="flex-1">`), i(d(o(b), null, {
 				default: c((t, r, i, o) => {

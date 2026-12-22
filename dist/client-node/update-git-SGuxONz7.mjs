@@ -20,7 +20,7 @@ var E = /*@__PURE__*/ n({
 				method: "POST",
 				data: e
 			});
-			t ? k.value = !1 : (await new Promise((e) => setTimeout(e, 800)), p.success($t("Plugin versions updated successfully")), E.push(`/admin/plugins/${D}?tab=versions`));
+			t ? k.value = !1 : (await new Promise((e) => setTimeout(e, 800)), p.success($t("Plugin versions updated successfully")), E.push(`/admin/plugins/installed/${D}?tab=versions`));
 		}), (n, i, s, f) => {
 			i(`<form${u(r({ class: "space-y-4 py-2" }, f))}><div class="flex-1">`), i(d(o(x), null, {
 				default: c((t, r, i, o) => {

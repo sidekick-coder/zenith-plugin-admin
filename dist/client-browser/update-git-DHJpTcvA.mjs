@@ -17,7 +17,7 @@ var T = { class: "flex-1" }, E = /* @__PURE__ */ i({
 				method: "POST",
 				data: e
 			});
-			t ? A.value = !1 : (await new Promise((e) => setTimeout(e, 800)), p.success($t("Plugin versions updated successfully")), D.push(`/admin/plugins/${O}?tab=versions`));
+			t ? A.value = !1 : (await new Promise((e) => setTimeout(e, 800)), p.success($t("Plugin versions updated successfully")), D.push(`/admin/plugins/installed/${O}?tab=versions`));
 		});
 		return (i, o) => (a(), e("form", {
 			class: "space-y-4 py-2",

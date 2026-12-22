@@ -90,7 +90,7 @@ var M = /*@__PURE__*/ o({
 							}, r, o)), n(v(f(k), {
 								variant: "outline",
 								disabled: F.value,
-								to: `/admin/plugins/${p.plugin.id}/update`
+								to: `/admin/plugins/installed/${p.plugin.id}/update`
 							}, {
 								default: h((e, n, r, o) => {
 									if (n) n(v(f(A), {
@@ -128,7 +128,7 @@ var M = /*@__PURE__*/ o({
 							}, 8, ["disabled"]), a(f(k), {
 								variant: "outline",
 								disabled: F.value,
-								to: `/admin/plugins/${p.plugin.id}/update`
+								to: `/admin/plugins/installed/${p.plugin.id}/update`
 							}, {
 								default: h(() => [a(f(A), {
 									name: "Download",
@@ -299,7 +299,7 @@ var M = /*@__PURE__*/ o({
 						}, 8, ["disabled"]), a(f(k), {
 							variant: "outline",
 							disabled: F.value,
-							to: `/admin/plugins/${p.plugin.id}/update`
+							to: `/admin/plugins/installed/${p.plugin.id}/update`
 						}, {
 							default: h(() => [a(f(A), {
 								name: "Download",
