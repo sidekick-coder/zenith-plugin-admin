@@ -1,7 +1,7 @@
 {
-  "/tmp/zenith-plugin-admin-release-UimdJM/repository/src/client/assets/styles.css": {
+  "/tmp/zenith-plugin-admin-release-sGBliE/repository/src/client/assets/styles.css": {
     "file": "styles.css",
-    "src": "/tmp/zenith-plugin-admin-release-UimdJM/repository/src/client/assets/styles.css"
+    "src": "/tmp/zenith-plugin-admin-release-sGBliE/repository/src/client/assets/styles.css"
   },
   "_AdminService-BnenS6db.mjs": {
     "file": "AdminService-BnenS6db.mjs",
@@ -35,6 +35,15 @@
     "file": "shared-DaItbAM8.mjs",
     "name": "shared"
   },
+  "src/client/components/HelloBtn.vue": {
+    "file": "HelloBtn-BhRpMp7q.mjs",
+    "name": "HelloBtn",
+    "src": "src/client/components/HelloBtn.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index.es-B4ouj9tw.mjs"
+    ]
+  },
   "src/client/components/PluginAbout.vue": {
     "file": "PluginAbout-BH96atOd.mjs",
     "name": "PluginAbout",
@@ -62,6 +71,18 @@
     "imports": [
       "_index.es-Gq5Vs5Un.mjs",
       "_index.es-B4ouj9tw.mjs"
+    ]
+  },
+  "src/client/events/components.ts": {
+    "file": "components-BmsBNaEx.mjs",
+    "name": "components",
+    "src": "src/client/events/components.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_index.es-Gq5Vs5Un.mjs"
+    ],
+    "dynamicImports": [
+      "src/client/components/HelloBtn.vue"
     ]
   },
   "src/client/events/layouts.ts": {
@@ -133,6 +154,7 @@
       "_shared-DaItbAM8.mjs"
     ],
     "dynamicImports": [
+      "src/client/events/components.ts",
       "src/client/events/layouts.ts",
       "src/client/events/menuItems.ts",
       "src/client/events/routes.ts",

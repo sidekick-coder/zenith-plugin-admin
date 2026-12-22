@@ -7,6 +7,12 @@
     "file": "Logo-BdW5tp9a.mjs",
     "name": "Logo"
   },
+  "src/client/components/HelloBtn.vue": {
+    "file": "HelloBtn-CJeE3Ro_.mjs",
+    "name": "HelloBtn",
+    "src": "src/client/components/HelloBtn.vue",
+    "isDynamicEntry": true
+  },
   "src/client/components/PluginAbout.vue": {
     "file": "PluginAbout-CquV3gGF.mjs",
     "name": "PluginAbout",
@@ -24,6 +30,15 @@
     "name": "PluginVersions",
     "src": "src/client/components/PluginVersions.vue",
     "isDynamicEntry": true
+  },
+  "src/client/events/components.ts": {
+    "file": "components-CoTTCzSX.mjs",
+    "name": "components",
+    "src": "src/client/events/components.ts",
+    "isDynamicEntry": true,
+    "dynamicImports": [
+      "src/client/components/HelloBtn.vue"
+    ]
   },
   "src/client/events/layouts.ts": {
     "file": "layouts-CLb9rkC_.mjs",
@@ -79,6 +94,7 @@
     "src": "src/client/index.ts",
     "isEntry": true,
     "dynamicImports": [
+      "src/client/events/components.ts",
       "src/client/events/layouts.ts",
       "src/client/events/menuItems.ts",
       "src/client/events/routes.ts",

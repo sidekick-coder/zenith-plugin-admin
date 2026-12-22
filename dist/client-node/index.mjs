@@ -5,6 +5,7 @@ var n = t(async () => {
 	await e.addSource({
 		id: "starter",
 		files: /* #__PURE__ */ Object.assign({
+			"./events/components.ts": () => import("./components-CoTTCzSX.mjs"),
 			"./events/layouts.ts": () => import("./layouts-CLb9rkC_.mjs"),
 			"./events/menuItems.ts": () => import("./menuItems-CXnwG0CQ.mjs"),
 			"./events/routes.ts": () => import("./routes-LWoUMh57.mjs"),

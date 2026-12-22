@@ -15,6 +15,12 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/AdminLayout-4BSiubdH.mjs",
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/styles.css"
   ],
+  "src/client/components/HelloBtn.vue": [
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/HelloBtn-CJeE3Ro_.mjs"
+  ],
+  "src/client/components/HelloBtn.vue?vue&type=script&setup=true&lang.ts": [
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/HelloBtn-CJeE3Ro_.mjs"
+  ],
   "src/client/components/Logo.vue": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/Logo-BdW5tp9a.mjs"
   ],
@@ -44,6 +50,9 @@
   ],
   "src/client/components/PluginVersions.vue?vue&type=script&setup=true&lang.ts": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginVersions-Ca12XKKW.mjs"
+  ],
+  "src/client/events/components.ts": [
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/components-CoTTCzSX.mjs"
   ],
   "src/client/events/layouts.ts": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/layouts-CLb9rkC_.mjs"
