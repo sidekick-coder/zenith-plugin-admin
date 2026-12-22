@@ -1,1 +1,0 @@
-import{defineListener as e}from"@sidekick-coder/zenith-kit/server";import t from"../misc/designSystem.mjs";var n=e(`design:registered`,({design:e})=>{e.systems.add(t)});export{n as default};

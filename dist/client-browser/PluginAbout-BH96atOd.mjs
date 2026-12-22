@@ -1,0 +1,56 @@
+import { createElementBlock as e, createTextVNode as t, createVNode as n, defineComponent as r, openBlock as i, toDisplayString as a, unref as o, withCtx as s } from "vue";
+import { $ as c, C as l, U as u, a as d, g as f, x as p } from "./index.es-B4ouj9tw.mjs";
+// src/client/components/PluginAbout.vue?vue&type=script&setup=true&lang.ts
+var m = { class: "space-y-4" }, h = /* @__PURE__ */ r({
+	inheritAttrs: !1,
+	__name: "PluginAbout",
+	props: { plugin: {
+		type: Object,
+		required: !0
+	} },
+	setup(r) {
+		return (h, g) => (i(), e("div", m, [n(o(p), null, {
+			default: s(() => [n(o(d), null, {
+				default: s(() => [n(o(f), null, {
+					default: s(() => [t(a(h.$t("Details")), 1)]),
+					_: 1
+				}), n(o(l), null, {
+					default: s(() => [t(a(h.$t("Plugin general information")), 1)]),
+					_: 1
+				})]),
+				_: 1
+			}), n(o(c), { class: "space-y-4" }, {
+				default: s(() => [
+					n(o(u), {
+						label: h.$t("ID"),
+						"model-value": r.plugin.id,
+						readonly: !0
+					}, null, 8, ["label", "model-value"]),
+					n(o(u), {
+						label: h.$t("Name"),
+						"model-value": r.plugin.name,
+						readonly: !0
+					}, null, 8, ["label", "model-value"]),
+					n(o(u), {
+						label: h.$t("Version"),
+						"model-value": r.plugin.version || "-",
+						readonly: !0
+					}, null, 8, ["label", "model-value"]),
+					n(o(u), {
+						label: h.$t("Directory"),
+						"model-value": r.plugin.directory,
+						readonly: !0
+					}, null, 8, ["label", "model-value"]),
+					n(o(u), {
+						label: h.$t("Status"),
+						"model-value": r.plugin.enabled ? h.$t("Enabled") : h.$t("Disabled"),
+						readonly: !0
+					}, null, 8, ["label", "model-value"])
+				]),
+				_: 1
+			})]),
+			_: 1
+		})]));
+	}
+});
+export { h as default };

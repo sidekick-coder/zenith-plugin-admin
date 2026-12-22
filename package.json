@@ -6,11 +6,11 @@
         "start": "NODE_ENV=production zenith-server",
         "dev": "zenith-server -w",
         "lint": "eslint",
-        "build": "npm-run-all build:server build:client-node build:client-browser",
-        "build:server": "tsdown",
-        "build:expose": "node bin/build-expose.ts",
-        "build:client-node": "vite build --config vite.config.node.ts",
-        "build:client-browser": "vite build --config vite.config.browser.ts"
+        "build": "npm-run-all build:server build:expose build:client:node build:client:browser",
+        "build:server": "node bin/build.ts -c server",
+        "build:expose": "node bin/build.ts -c expose",
+        "build:client:node": "vite build --config vite.config.node.ts",
+        "build:client:browser": "vite build --config vite.config.browser.ts"
     },
     "files": [
         "dist/expose-server",
@@ -37,7 +37,7 @@
         "#shared/*": "./src/shared/*"
     },
     "dependencies": {
-        "@sidekick-coder/zenith-kit": "^0.7.4",
+        "@sidekick-coder/zenith-kit": "^0.7.5",
         "@sidekick-coder/zenith-plugin-design": "^0.0.2",
         "kysely": "^0.29.9",
         "valibot": "^1.5.0"
