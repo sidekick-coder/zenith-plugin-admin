@@ -42,7 +42,7 @@ const onSubmit = handleSubmit(async (payload) => {
 
     await new Promise(resolve => setTimeout(resolve, 800))
 
-    router.push(`/admin/plugins/${pluginId}?tab=versions`)
+    router.push(`/admin/plugins/installed/${pluginId}?tab=versions`)
 })
 
 </script>

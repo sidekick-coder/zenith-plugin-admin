@@ -166,7 +166,7 @@ onMounted(async () => {
                 <Button
                     variant="outline"
                     :disabled="fetching"
-                    :to="`/admin/plugins/${props.plugin.id}/update`"
+                    :to="`/admin/plugins/installed/${props.plugin.id}/update`"
                 >
                     <ZIcon
                         name="Download"

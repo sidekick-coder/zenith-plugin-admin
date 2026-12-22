@@ -38,7 +38,7 @@ const pluginId = route.params.pluginId as string
                 <CardFooter>
                     <ZButton
                         type="submit"
-                        :to="`/admin/plugins/${pluginId}/update-git`"
+                        :to="`/admin/plugins/installed/${pluginId}/update-git`"
                     >
                         {{ $t('Update') }}
                     </ZButton>
@@ -56,7 +56,7 @@ const pluginId = route.params.pluginId as string
                 <CardFooter>
                     <ZButton
                         type="submit"
-                        :to="`/admin/plugins/${pluginId}/update-bundle`"
+                        :to="`/admin/plugins/installed/${pluginId}/update-bundle`"
                     >
                         {{ $t('Update') }}
                     </ZButton>

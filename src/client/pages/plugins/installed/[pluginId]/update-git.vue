@@ -48,7 +48,7 @@ const onSubmit = handleSubmit(async (payload) => {
 
     toast.success($t('Plugin versions updated successfully'))
 
-    router.push(`/admin/plugins/${pluginId}?tab=versions`)
+    router.push(`/admin/plugins/installed/${pluginId}?tab=versions`)
 })
 </script>
 <template>
