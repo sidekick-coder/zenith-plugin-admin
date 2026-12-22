@@ -48,7 +48,7 @@ async function server() {
     await tsdown({
         entry: [
             'src/server/index.ts',
-            'src/server/api/**/*.ts',
+            'src/server/events/*.ts',
         ],
         outDir: 'dist/server',
         tsconfig: 'tsconfig.server.json',
