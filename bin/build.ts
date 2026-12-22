@@ -54,6 +54,7 @@ async function server() {
         tsconfig: 'tsconfig.server.json',
         minify: true,
         unbundle: true,
+        dts: false
     })
 }
 
