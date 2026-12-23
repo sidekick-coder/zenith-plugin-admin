@@ -50,13 +50,13 @@
     ]
   },
   "src/client/events/menuItems.ts": {
-    "file": "menuItems-CXnwG0CQ.mjs",
+    "file": "menuItems-BEuGeVgM.mjs",
     "name": "menuItems",
     "src": "src/client/events/menuItems.ts",
     "isDynamicEntry": true
   },
   "src/client/events/routes.ts": {
-    "file": "routes-LWoUMh57.mjs",
+    "file": "routes-ngLUhaPx.mjs",
     "name": "routes",
     "src": "src/client/events/routes.ts",
     "isDynamicEntry": true,
@@ -115,7 +115,7 @@
     ]
   },
   "src/client/pages/errors/404.vue": {
-    "file": "404-THQzEjqR.mjs",
+    "file": "404-Bmke8qmH.mjs",
     "name": "404",
     "src": "src/client/pages/errors/404.vue",
     "isDynamicEntry": true

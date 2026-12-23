@@ -3,7 +3,7 @@ import { defineListener as e, guard as t } from "@sidekick-coder/zenith-kit/clie
 var n = e("router:registered", ({ router: e }) => {
 	e.addSource({
 		files: /* #__PURE__ */ Object.assign({
-			"../pages/errors/404.vue": () => import("./404-THQzEjqR.mjs"),
+			"../pages/errors/404.vue": () => import("./404-Bmke8qmH.mjs"),
 			"../pages/errors/[custom].vue": () => import("./_custom_-CMaC9hMB.mjs"),
 			"../pages/index.vue": () => import("./pages-BuwPncS_.mjs"),
 			"../pages/marketplace/[pluginId].vue": () => import("./_pluginId_-DR4BMvnI.mjs"),
@@ -29,7 +29,7 @@ var n = e("router:registered", ({ router: e }) => {
 		})]
 	}), e.addRoute({
 		path: "/admin/:pathMatch(.*)*",
-		component: () => import("./404-THQzEjqR.mjs"),
+		component: () => import("./404-Bmke8qmH.mjs"),
 		meta: { layout: "admin" }
 	});
 });

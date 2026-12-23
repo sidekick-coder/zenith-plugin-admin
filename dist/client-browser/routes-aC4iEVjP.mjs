@@ -3,7 +3,7 @@ import { f as e, g as t } from "./index.es-Gq5Vs5Un.mjs";
 var n = t("router:registered", ({ router: t }) => {
 	t.addSource({
 		files: /* #__PURE__ */ Object.assign({
-			"../pages/errors/404.vue": () => import("./404-CqQdfTOT.mjs"),
+			"../pages/errors/404.vue": () => import("./404-BzLwSc0M.mjs"),
 			"../pages/errors/[custom].vue": () => import("./_custom_-DOBA-x9a.mjs"),
 			"../pages/index.vue": () => import("./pages-rQbnNen9.mjs"),
 			"../pages/marketplace/[pluginId].vue": () => import("./_pluginId_-D8vL1sw1.mjs"),
@@ -29,7 +29,7 @@ var n = t("router:registered", ({ router: t }) => {
 		})]
 	}), t.addRoute({
 		path: "/admin/:pathMatch(.*)*",
-		component: () => import("./404-CqQdfTOT.mjs"),
+		component: () => import("./404-BzLwSc0M.mjs"),
 		meta: { layout: "admin" }
 	});
 });

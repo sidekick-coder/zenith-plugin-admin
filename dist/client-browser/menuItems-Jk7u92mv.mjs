@@ -15,6 +15,19 @@ var t = e("admin:registered", ({ admin: e }) => {
 		to: "/admin/marketplace",
 		group: "plugins"
 	}), e.menu.addGroup({
+		id: "database",
+		label: "Database"
+	}), e.menu.add({
+		label: "Migrations",
+		icon: "Database",
+		to: "/admin/migrations",
+		group: "database"
+	}), e.menu.add({
+		label: "Seeds",
+		icon: "sprout",
+		to: "/admin/seeders",
+		group: "database"
+	}), e.menu.addGroup({
 		id: "system",
 		label: "System"
 	}), e.menu.add({

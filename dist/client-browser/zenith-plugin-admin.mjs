@@ -13,8 +13,8 @@ var n = t(async () => {
 		files: /* #__PURE__ */ Object.assign({
 			"./events/components.ts": () => import("./components-BmsBNaEx.mjs"),
 			"./events/layouts.ts": () => import("./layouts-eNVry6kf.mjs"),
-			"./events/menuItems.ts": () => import("./menuItems-dA4D1LRS.mjs"),
-			"./events/routes.ts": () => import("./routes-DgHse7UQ.mjs"),
+			"./events/menuItems.ts": () => import("./menuItems-Jk7u92mv.mjs"),
+			"./events/routes.ts": () => import("./routes-aC4iEVjP.mjs"),
 			"./events/service.ts": () => import("./service-Bya1LqVR.mjs")
 		})
 	});

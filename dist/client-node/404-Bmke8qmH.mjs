@@ -7,7 +7,7 @@ var s = /*@__PURE__*/ e({
 	__ssrInlineRender: !0,
 	setup(e) {
 		return (e, r, s, c) => {
-			r(`<div${i(t({ class: "flex items-center justify-center h-screen text-2xl font-bold text-gray-500" }, c))}><div class="flex flex-col items-center gap-4">`), r(a(n(o), {
+			r(`<div${i(t({ class: "flex items-center justify-center h-full text-2xl font-bold text-gray-500" }, c))}><div class="flex flex-col items-center gap-4">`), r(a(n(o), {
 				name: "ShieldAlert",
 				class: "size-20"
 			}, null, s)), r("<div>404 error</div></div></div>");

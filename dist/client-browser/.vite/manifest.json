@@ -1,7 +1,7 @@
 {
-  "/tmp/zenith-plugin-admin-release-sGBliE/repository/src/client/assets/styles.css": {
+  "/tmp/zenith-plugin-admin-release-lTfppT/repository/src/client/assets/styles.css": {
     "file": "styles.css",
-    "src": "/tmp/zenith-plugin-admin-release-sGBliE/repository/src/client/assets/styles.css"
+    "src": "/tmp/zenith-plugin-admin-release-lTfppT/repository/src/client/assets/styles.css"
   },
   "_AdminService-BnenS6db.mjs": {
     "file": "AdminService-BnenS6db.mjs",
@@ -98,7 +98,7 @@
     ]
   },
   "src/client/events/menuItems.ts": {
-    "file": "menuItems-dA4D1LRS.mjs",
+    "file": "menuItems-Jk7u92mv.mjs",
     "name": "menuItems",
     "src": "src/client/events/menuItems.ts",
     "isDynamicEntry": true,
@@ -107,7 +107,7 @@
     ]
   },
   "src/client/events/routes.ts": {
-    "file": "routes-DgHse7UQ.mjs",
+    "file": "routes-aC4iEVjP.mjs",
     "name": "routes",
     "src": "src/client/events/routes.ts",
     "isDynamicEntry": true,
@@ -178,7 +178,7 @@
     ]
   },
   "src/client/pages/errors/404.vue": {
-    "file": "404-CqQdfTOT.mjs",
+    "file": "404-BzLwSc0M.mjs",
     "name": "404",
     "src": "src/client/pages/errors/404.vue",
     "isDynamicEntry": true,

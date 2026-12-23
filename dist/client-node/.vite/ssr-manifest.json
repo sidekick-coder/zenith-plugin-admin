@@ -58,10 +58,10 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/layouts-CLb9rkC_.mjs"
   ],
   "src/client/events/menuItems.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/menuItems-CXnwG0CQ.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/menuItems-BEuGeVgM.mjs"
   ],
   "src/client/events/routes.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/routes-LWoUMh57.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/routes-ngLUhaPx.mjs"
   ],
   "src/client/events/service.ts": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/service-BfqsMm-3.mjs"
@@ -80,10 +80,10 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/styles.css"
   ],
   "src/client/pages/errors/404.vue": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/404-THQzEjqR.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/404-Bmke8qmH.mjs"
   ],
   "src/client/pages/errors/404.vue?vue&type=script&setup=true&lang.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/404-THQzEjqR.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/404-Bmke8qmH.mjs"
   ],
   "src/client/pages/errors/[custom].vue": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/_custom_-CMaC9hMB.mjs"
