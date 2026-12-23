@@ -21,6 +21,25 @@ export default defineListener('admin:registered', ({ admin }) => {
     })
 
     admin.menu.addGroup({
+        id: 'database',
+        label: 'Database',
+    })
+
+    admin.menu.add({
+        label: 'Migrations',
+        icon: 'Database',
+        to: '/admin/migrations',
+        group: 'database',
+    })
+
+    admin.menu.add({
+        label: 'Seeds',
+        icon: 'sprout',
+        to: '/admin/seeders',
+        group: 'database',
+    })
+
+    admin.menu.addGroup({
         id: 'system',
         label: 'System',
     })
