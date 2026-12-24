@@ -1,7 +1,7 @@
 import { Fragment as e, computed as t, createBlock as n, createCommentVNode as r, createTextVNode as i, createVNode as a, defineComponent as o, onMounted as s, openBlock as c, ref as l, renderList as u, toDisplayString as d, unref as f, useSSRContext as p, watch as m, withCtx as h } from "vue";
 import { ssrInterpolate as g, ssrRenderClass as _, ssrRenderComponent as v, ssrRenderList as y } from "vue/server-renderer";
 import { fetcher as b, waitForServer as x } from "@sidekick-coder/zenith-kit/client";
-import { Badge as S, Card as C, CardContent as w, CardDescription as T, CardHeader as E, CardTitle as D, ZAlertButton as O, ZButton as k, ZIcon as A, ZPagination as j } from "@sidekick-coder/zenith-kit/components";
+import { Badge as S, Card as C, CardContent as w, CardDescription as T, CardHeader as E, CardTitle as D, ZAlert as O, ZButton as k, ZIcon as A, ZPagination as j } from "@sidekick-coder/zenith-kit/components";
 // src/client/components/PluginVersions.vue?vue&type=script&setup=true&lang.ts
 var M = /*@__PURE__*/ o({
 	inheritAttrs: !1,
@@ -178,23 +178,39 @@ var M = /*@__PURE__*/ o({
 										else return [i(d(t.$t("Current")), 1)];
 									}),
 									_: 2
-								}, l, p)) : s("<!---->"), U(e) ? s("<!---->") : s(v(f(O), {
-									variant: "outline",
-									size: "sm",
+								}, l, p)) : s("<!---->"), s(v(f(O), {
+									handler: () => q(e),
 									title: t.$t("Change version"),
-									description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash]),
-									"toast-on-success": "",
-									onConfirm: (t) => q(e)
+									description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash])
 								}, {
-									default: h((e, n, r, o) => {
-										if (n) n(v(f(A), {
-											name: "GitPullRequest",
-											class: "size-3.5"
-										}, null, r, o)), n(` ${g(t.$t("Checkout"))}`);
-										else return [a(f(A), {
-											name: "GitPullRequest",
-											class: "size-3.5"
-										}), i(" " + d(t.$t("Checkout")), 1)];
+									default: h((o, s, l, u) => {
+										if (s) U(e) ? s("<!---->") : s(v(f(k), {
+											variant: "outline",
+											size: "sm"
+										}, {
+											default: h((e, n, r, o) => {
+												if (n) n(v(f(A), {
+													name: "GitPullRequest",
+													class: "size-3.5"
+												}, null, r, o)), n(` ${g(t.$t("Checkout"))}`);
+												else return [a(f(A), {
+													name: "GitPullRequest",
+													class: "size-3.5"
+												}), i(" " + d(t.$t("Checkout")), 1)];
+											}),
+											_: 2
+										}, l, u));
+										else return [U(e) ? r("", !0) : (c(), n(f(k), {
+											key: 0,
+											variant: "outline",
+											size: "sm"
+										}, {
+											default: h(() => [a(f(A), {
+												name: "GitPullRequest",
+												class: "size-3.5"
+											}), i(" " + d(t.$t("Checkout")), 1)]),
+											_: 1
+										}))];
 									}),
 									_: 2
 								}, l, p)), s("</div></div>");
@@ -240,25 +256,28 @@ var M = /*@__PURE__*/ o({
 							}, {
 								default: h(() => [i(d(t.$t("Current")), 1)]),
 								_: 1
-							})) : r("", !0), U(e) ? r("", !0) : (c(), n(f(O), {
-								key: 1,
-								variant: "outline",
-								size: "sm",
+							})) : r("", !0), a(f(O), {
+								handler: () => q(e),
 								title: t.$t("Change version"),
-								description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash]),
-								"toast-on-success": "",
-								onConfirm: (t) => q(e)
+								description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash])
 							}, {
-								default: h(() => [a(f(A), {
-									name: "GitPullRequest",
-									class: "size-3.5"
-								}), i(" " + d(t.$t("Checkout")), 1)]),
-								_: 1
-							}, 8, [
+								default: h(() => [U(e) ? r("", !0) : (c(), n(f(k), {
+									key: 0,
+									variant: "outline",
+									size: "sm"
+								}, {
+									default: h(() => [a(f(A), {
+										name: "GitPullRequest",
+										class: "size-3.5"
+									}), i(" " + d(t.$t("Checkout")), 1)]),
+									_: 1
+								}))]),
+								_: 2
+							}, 1032, [
+								"handler",
 								"title",
-								"description",
-								"onConfirm"
-							]))])], 2))), 128)), B.value > 1 ? (c(), n(f(j), {
+								"description"
+							])])], 2))), 128)), B.value > 1 ? (c(), n(f(j), {
 								key: 2,
 								page: z.value,
 								"total-pages": B.value,
@@ -348,25 +367,28 @@ var M = /*@__PURE__*/ o({
 						}, {
 							default: h(() => [i(d(t.$t("Current")), 1)]),
 							_: 1
-						})) : r("", !0), U(e) ? r("", !0) : (c(), n(f(O), {
-							key: 1,
-							variant: "outline",
-							size: "sm",
+						})) : r("", !0), a(f(O), {
+							handler: () => q(e),
 							title: t.$t("Change version"),
-							description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash]),
-							"toast-on-success": "",
-							onConfirm: (t) => q(e)
+							description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash])
 						}, {
-							default: h(() => [a(f(A), {
-								name: "GitPullRequest",
-								class: "size-3.5"
-							}), i(" " + d(t.$t("Checkout")), 1)]),
-							_: 1
-						}, 8, [
+							default: h(() => [U(e) ? r("", !0) : (c(), n(f(k), {
+								key: 0,
+								variant: "outline",
+								size: "sm"
+							}, {
+								default: h(() => [a(f(A), {
+									name: "GitPullRequest",
+									class: "size-3.5"
+								}), i(" " + d(t.$t("Checkout")), 1)]),
+								_: 1
+							}))]),
+							_: 2
+						}, 1032, [
+							"handler",
 							"title",
-							"description",
-							"onConfirm"
-						]))])], 2))), 128)), B.value > 1 ? (c(), n(f(j), {
+							"description"
+						])])], 2))), 128)), B.value > 1 ? (c(), n(f(j), {
 							key: 2,
 							page: z.value,
 							"total-pages": B.value,

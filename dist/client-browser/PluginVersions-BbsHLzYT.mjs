@@ -1,6 +1,6 @@
 import { Fragment as e, computed as t, createBlock as n, createCommentVNode as r, createElementBlock as i, createElementVNode as a, createTextVNode as o, createVNode as s, defineComponent as c, normalizeClass as l, onMounted as u, openBlock as d, ref as f, renderList as p, toDisplayString as m, unref as h, watch as g, withCtx as _ } from "vue";
 import { n as v, p as y } from "./index.es-Gq5Vs5Un.mjs";
-import { $ as b, C as x, D as S, N as C, S as w, a as T, g as E, i as D, t as O, x as k } from "./index.es-B4ouj9tw.mjs";
+import { $ as b, C as x, D as S, N as C, a as w, et as T, g as E, i as D, t as O, x as k } from "./index.es-B4ouj9tw.mjs";
 // src/client/components/PluginVersions.vue?vue&type=script&setup=true&lang.ts
 var A = { class: "flex items-center gap-2" }, j = { class: "flex items-center gap-2" }, M = { class: "px-4 py-6 text-center text-sm text-muted-foreground" }, ee = { class: "flex flex-wrap gap-2" }, te = { class: "rounded-md border divide-y" }, ne = {
 	key: 0,
@@ -54,7 +54,7 @@ var A = { class: "flex items-center gap-2" }, j = { class: "flex items-center ga
 		}), u(async () => {
 			await re(), $();
 		}), (t, c) => (d(), n(h(k), null, {
-			default: _(() => [s(h(T), { class: "flex items-center justify-between" }, {
+			default: _(() => [s(h(w), { class: "flex items-center justify-between" }, {
 				default: _(() => [a("div", A, [s(h(S), {
 					name: "GitCommit",
 					class: "size-5"
@@ -122,25 +122,28 @@ var A = { class: "flex items-center gap-2" }, j = { class: "flex items-center ga
 				}, {
 					default: _(() => [o(m(t.$t("Current")), 1)]),
 					_: 1
-				})) : r("", !0), Q(e) ? r("", !0) : (d(), n(h(w), {
-					key: 1,
-					variant: "outline",
-					size: "sm",
+				})) : r("", !0), s(h(T), {
+					handler: () => ae(e),
 					title: t.$t("Change version"),
-					description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash]),
-					"toast-on-success": "",
-					onConfirm: (t) => ae(e)
+					description: t.$t("Are you sure you want to switch to version :0?", [e.short_hash])
 				}, {
-					default: _(() => [s(h(S), {
-						name: "GitPullRequest",
-						class: "size-3.5"
-					}), o(" " + m(t.$t("Checkout")), 1)]),
-					_: 1
-				}, 8, [
+					default: _(() => [Q(e) ? r("", !0) : (d(), n(h(C), {
+						key: 0,
+						variant: "outline",
+						size: "sm"
+					}, {
+						default: _(() => [s(h(S), {
+							name: "GitPullRequest",
+							class: "size-3.5"
+						}), o(" " + m(t.$t("Checkout")), 1)]),
+						_: 1
+					}))]),
+					_: 2
+				}, 1032, [
+					"handler",
 					"title",
-					"description",
-					"onConfirm"
-				]))])], 2))), 128)), Y.value > 1 ? (d(), n(h(D), {
+					"description"
+				])])], 2))), 128)), Y.value > 1 ? (d(), n(h(D), {
 					key: 2,
 					page: J.value,
 					"total-pages": Y.value,

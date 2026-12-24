@@ -46,10 +46,10 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginAdvanced-Cd4drCZA.mjs"
   ],
   "src/client/components/PluginVersions.vue": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginVersions-Ca12XKKW.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginVersions-BiADqTs1.mjs"
   ],
   "src/client/components/PluginVersions.vue?vue&type=script&setup=true&lang.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginVersions-Ca12XKKW.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/PluginVersions-BiADqTs1.mjs"
   ],
   "src/client/events/components.ts": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/components-CoTTCzSX.mjs"
@@ -61,7 +61,7 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/menuItems-BEuGeVgM.mjs"
   ],
   "src/client/events/routes.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/routes-ngLUhaPx.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/routes-BthsOew7.mjs"
   ],
   "src/client/events/service.ts": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/service-BfqsMm-3.mjs"
@@ -134,10 +134,10 @@
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/install-BE2jyC2O.mjs"
   ],
   "src/client/pages/plugins/installed/[pluginId]/index.vue": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/_pluginId_-DbBkW8mI.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/_pluginId_-Ck-lzVhg.mjs"
   ],
   "src/client/pages/plugins/installed/[pluginId]/index.vue?vue&type=script&setup=true&lang.ts": [
-    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/_pluginId_-DbBkW8mI.mjs"
+    "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/_pluginId_-Ck-lzVhg.mjs"
   ],
   "src/client/pages/plugins/installed/[pluginId]/update-bundle.vue": [
     "/plugins/01M9XFSHPQJBD2T0NP1PZNN6M1/vendor/update-bundle-HUfYl2pr.mjs"

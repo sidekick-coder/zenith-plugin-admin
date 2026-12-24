@@ -14,7 +14,7 @@ var n = t(async () => {
 			"./events/components.ts": () => import("./components-BmsBNaEx.mjs"),
 			"./events/layouts.ts": () => import("./layouts-eNVry6kf.mjs"),
 			"./events/menuItems.ts": () => import("./menuItems-Jk7u92mv.mjs"),
-			"./events/routes.ts": () => import("./routes-aC4iEVjP.mjs"),
+			"./events/routes.ts": () => import("./routes-DewKxJIx.mjs"),
 			"./events/service.ts": () => import("./service-Bya1LqVR.mjs")
 		})
 	});

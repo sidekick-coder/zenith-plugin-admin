@@ -1,7 +1,7 @@
 {
-  "/tmp/zenith-plugin-admin-release-lTfppT/repository/src/client/assets/styles.css": {
+  "/tmp/zenith-plugin-admin-release-fhXOTU/repository/src/client/assets/styles.css": {
     "file": "styles.css",
-    "src": "/tmp/zenith-plugin-admin-release-lTfppT/repository/src/client/assets/styles.css"
+    "src": "/tmp/zenith-plugin-admin-release-fhXOTU/repository/src/client/assets/styles.css"
   },
   "_AdminService-BnenS6db.mjs": {
     "file": "AdminService-BnenS6db.mjs",
@@ -64,7 +64,7 @@
     ]
   },
   "src/client/components/PluginVersions.vue": {
-    "file": "PluginVersions-CqiW-pI0.mjs",
+    "file": "PluginVersions-BbsHLzYT.mjs",
     "name": "PluginVersions",
     "src": "src/client/components/PluginVersions.vue",
     "isDynamicEntry": true,
@@ -107,7 +107,7 @@
     ]
   },
   "src/client/events/routes.ts": {
-    "file": "routes-aC4iEVjP.mjs",
+    "file": "routes-DewKxJIx.mjs",
     "name": "routes",
     "src": "src/client/events/routes.ts",
     "isDynamicEntry": true,
@@ -266,7 +266,7 @@
     ]
   },
   "src/client/pages/plugins/installed/[pluginId]/index.vue": {
-    "file": "_pluginId_-3mKdtI9w.mjs",
+    "file": "_pluginId_-eyLWiHMD.mjs",
     "name": "_pluginId_",
     "src": "src/client/pages/plugins/installed/[pluginId]/index.vue",
     "isDynamicEntry": true,

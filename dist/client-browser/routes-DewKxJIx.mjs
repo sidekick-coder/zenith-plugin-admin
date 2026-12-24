@@ -12,7 +12,7 @@ var n = t("router:registered", ({ router: t }) => {
 			"../pages/plugins/install-bundle.vue": () => import("./install-bundle-BqmgjpR0.mjs"),
 			"../pages/plugins/install-git.vue": () => import("./install-git-BUfmR07x.mjs"),
 			"../pages/plugins/install.vue": () => import("./install-DhVQA9MY.mjs"),
-			"../pages/plugins/installed/[pluginId]/index.vue": () => import("./_pluginId_-3mKdtI9w.mjs"),
+			"../pages/plugins/installed/[pluginId]/index.vue": () => import("./_pluginId_-eyLWiHMD.mjs"),
 			"../pages/plugins/installed/[pluginId]/update-bundle.vue": () => import("./update-bundle-BobuUMFw.mjs"),
 			"../pages/plugins/installed/[pluginId]/update-git.vue": () => import("./update-git-DHJpTcvA.mjs"),
 			"../pages/plugins/installed/[pluginId]/update.vue": () => import("./update-CquSaxnN.mjs"),

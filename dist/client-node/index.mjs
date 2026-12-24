@@ -8,7 +8,7 @@ var n = t(async () => {
 			"./events/components.ts": () => import("./components-CoTTCzSX.mjs"),
 			"./events/layouts.ts": () => import("./layouts-CLb9rkC_.mjs"),
 			"./events/menuItems.ts": () => import("./menuItems-BEuGeVgM.mjs"),
-			"./events/routes.ts": () => import("./routes-ngLUhaPx.mjs"),
+			"./events/routes.ts": () => import("./routes-BthsOew7.mjs"),
 			"./events/service.ts": () => import("./service-BfqsMm-3.mjs")
 		})
 	});
