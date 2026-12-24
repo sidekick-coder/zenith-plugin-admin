@@ -14,6 +14,7 @@ import {
     ZButton as Button,
     ZIcon,
     ZPagination,
+    ZAlert,
 } from '@sidekick-coder/zenith-kit/components'
 
 defineOptions({ inheritAttrs: false })
@@ -263,21 +264,23 @@ onMounted(async () => {
                                 {{ $t('Current') }}
                             </Badge>
 
-                            <AlertButton
-                                v-if="!isCurrentCommit(commit)"
-                                variant="outline"
-                                size="sm"
+                            <ZAlert
+                                :handler="() => checkout(commit)"
                                 :title="$t('Change version')"
                                 :description="$t('Are you sure you want to switch to version :0?', [commit.short_hash])"
-                                :toast-on-success="''"
-                                @confirm="checkout(commit)"
                             >
-                                <ZIcon
-                                    name="GitPullRequest"
-                                    class="size-3.5"
-                                />
-                                {{ $t('Checkout') }}
-                            </AlertButton>
+                                <Button
+                                    v-if="!isCurrentCommit(commit)"
+                                    variant="outline"
+                                    size="sm"
+                                >
+                                    <ZIcon
+                                        name="GitPullRequest"
+                                        class="size-3.5"
+                                    />
+                                    {{ $t('Checkout') }}
+                                </Button>
+                            </ZAlert>
                         </div>
                     </div>
 
